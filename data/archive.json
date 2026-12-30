@@ -1,0 +1,3255 @@
+[
+  {
+    "cars": [
+      "Iveco Mekong Star",
+      "Transinco 1-5Auto A/C B80A/B80C",
+      "Mercedes Benz B80 CityStar Euro 2 Connector",
+      "Huyndai Aero City 540SL CNG",
+      "Hyundai New Super Aero City F/L CNG (2011 - 2020)",
+      "Hyundai New Super Aero City F/L CNG",
+      "Samco City Hi-Class I.47",
+      "Samco City I 47 BGQ5-1/BGQ6/BQG7"
+    ],
+    "page": 1,
+    "number": "01",
+    "archive": [
+      "Sài Gòn - Chợ Bình Tây (1)",
+      "Chợ Bến Thành - Chợ Bình Tây (2)",
+      "Bến Thành (Công trường Mê Linh) - Bến xe Chợ Lớn (3)",
+      "Công trường Mê Linh - Bến Thành - BX. Chợ Lớn (4)",
+      "Ga Ba Son - Bến xe buýt Chợ Lớn (876-2026) (5)"
+    ],
+    "name": "Ga Ba Son – Bến xe buýt Chợ Lớn",
+    "voice": "Tuyến xe từ Ga Ba Son, đi Bến xe buýt Chợ Lớn."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto A/C B80A/B80C",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Iveco Mekong Star",
+      "Samco BG7, BG7w",
+      "Saigonbus B80S",
+      "Samco City I.51 Diesel"
+    ],
+    "page": 1,
+    "number": "02",
+    "archive": [
+      "Sài Gòn - An Lạc (1)",
+      "Bến Thành - Bến xe Miền Tây (2)"
+    ],
+    "name": "Bến Thành – Bến xe Miền Tây",
+    "voice": "Tuyến xe từ Bến Thành, đi Bến xe Miền Tây."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80C, AT B55A/B55C",
+      "Iveco Mekong Star",
+      "Samco BG7, BG7w",
+      "Transinco 3-2Auto (Bahai) CA B80",
+      "Samco City I.47 BGQ5-1",
+      "KimLong B60EV KLMH852ECT"
+    ],
+    "page": 1,
+    "number": "03",
+    "archive": [
+      "Sài Gòn - Chợ Đường (1)",
+      "Sài Gòn - An Nhơn - Thạnh Lộc (2)",
+      "Bến Thành - Thạnh Lộc (3)",
+      "Bến Thành - Thạnh Xuân (4)"
+    ],
+    "name": "Bến Thành – Thạnh Xuân",
+    "voice": "Tuyến xe từ Bến Thành, đi Thạnh Xuân."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Iveco Mekong Star",
+      "Samco BG7, BG7w",
+      "Samco City I.47 BGQ5-1, BGQ6, BGQ7",
+      "Thaco Garden 79CT, Samco City Hi Class I.40, I.47, I.51",
+      "KimLong B30EV KLMH659ECT",
+      "KimLong B40EV KLMH810ECT (5) - TC"
+    ],
+    "page": 1,
+    "number": "04",
+    "archive": [
+      "Sài Gòn - Cộng Hòa - An Sương (1)",
+      "Bến Thành - Cộng Hòa - Bến xe An Sương (2)"
+    ],
+    "name": "Bến Thành – Cộng Hòa – Bến xe An Sương",
+    "voice": "Tuyến xe từ Bến Thành, đi Cộng Hòa, đi Bến xe An Sương."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80C (1),",
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Daewoo BS090D8",
+      "Samco City I.40 BGP1E4",
+      "Samco City I.40 - I.40 Hi-Class"
+    ],
+    "page": 1,
+    "number": "05",
+    "archive": [
+      "Lê Hồng Phong - Biên Hòa (1)",
+      "Bến xe buýt Chợ Lớn - Bến xe Biên Hòa (2)"
+    ],
+    "name": "Bến xe buýt Chợ Lớn – Bến xe Biên Hòa",
+    "voice": "Tuyến xe từ Bến xe buýt Chợ Lớn, đi Bến xe Biên Hòa."
+  },
+  {
+    "cars": [
+      "Transinco HCM BHT 89 (Xe buýt 02 tầng)",
+      "Transinco HCM B80 TQ",
+      "Tracomeco HCM B80",
+      "Transinco 1-5Auto AC B80A (xe buýt cửa sổ bo góc)",
+      "Transinco 1-5Auto AC B80C",
+      "Daewoo BS106",
+      "Huyndai Aero City 540SL",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Tracomeco HCM BHT 89 (Xe buýt 02 tầng) (dừng hoạt động từ 2018)",
+      "Transinco 1 5Auto Newcity B55 CNG TC"
+    ],
+    "page": 1,
+    "number": "06",
+    "archive": [
+      "Lê Hồng Phong - Thủ Đức (1)",
+      "Bến xe Chợ Lớn - Thủ Đức (2)",
+      "Bến xe buýt Chợ Lớn - ĐH Nông Lâm (3)",
+      "Bến xe buýt Chợ Lớn - (Nguyễn Đình Chiểu) - Đại học Nông Lâm (4)"
+    ],
+    "name": "Bến xe buýt Chợ Lớn – (Nguyễn Đình Chiểu) – Đại học Nông Lâm",
+    "voice": "Tuyến xe từ Bến xe buýt Chợ Lớn, đi (Nguyễn Đình Chiểu), đi Đại học Nông Lâm."
+  },
+  {
+    "cars": [
+      "Daihatsu Citivan",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Transinco 1-5Auto AC B80A/B80C (xe buýt cửa sổ bo góc)",
+      "Samco B.LS.01 (BG1, BG7)",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Kim Long B55D KLMH835CT Euro 5"
+    ],
+    "page": 1,
+    "number": "07",
+    "archive": [
+      "Bến xe Chợ Lớn - Gò Vấp (1)",
+      "Gò Vấp (Bãi hậu cần Số 1) - Ga Sài Gòn (từ 20/1/2017) - Bến xe buýt Chợ Lớn (2)"
+    ],
+    "name": "Gò Vấp (Bãi hậu cần Số 1) – Ga Sài Gòn – Bến xe buýt Chợ Lớn",
+    "voice": "Tuyến xe từ Gò Vấp (Bãi hậu cần Số 1), đi Ga Sài Gòn, đi Bến xe buýt Chợ Lớn."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A (Cửa sổ bo góc)",
+      "Transinco 1-5Auto AC B80C",
+      "Transinco 1-5Auto HCM B80 TQ",
+      "Tracomeco HCM B80",
+      "Hyundai Super Aero City (540 SL)/CNG",
+      "Daewoo BS106",
+      "Samco City H.68 CNG BF4",
+      "KimLong B80EV KLMH1050ECT (2025 và 2026)"
+    ],
+    "page": 1,
+    "number": "08",
+    "archive": [
+      "Bến xe Ký Thủ Ôn - Thủ Đức (1)",
+      "BX Quận 8 - Lý Thường Kiệt - Hoàng Văn Thụ - Thủ Đức (2)",
+      "BX Quận 8 - Thủ Đức (Trạm xe Cầu Ngang) (3)",
+      "BX Quận 8 - Thủ Đức (Trạm Trường Đại học Sư phạm Kỹ thuật (4)",
+      "BX Quận 8 - Thủ Đức (trạm Trường Đại học Khoa học Tự nhiên) (5)",
+      "Bến xe buýt Quận 8 - Đại học Quốc gia (6) (KTX A + KTX B)"
+    ],
+    "name": "Bến xe buýt Quận 8 – Đại học Quốc gia (KTX A + KTX B)",
+    "voice": "Tuyến xe từ Bến xe buýt Quận 8, đi Đại học Quốc gia (ký túc xá A + ký túc xá B)."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C (TC)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco City I.47 BGQ5-1 (TC)",
+      "Golden Dragon B55 XML6845J15C",
+      "Kim Long B60-EV KLMH865ECT"
+    ],
+    "page": 1,
+    "number": "09",
+    "archive": [
+      "Chợ Lớn - Hưng Long (1)",
+      "BX Chợ Lớn - Hưng Long (2)",
+      "BX Chợ Lớn - Quốc lộ 1A - Hưng Long (3)",
+      "BX Chợ Lớn - Bình Chánh - Hưng Long (4)"
+    ],
+    "name": "Bến xe Chợ Lớn – Bình Chánh – Hưng Long",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Bình Chánh, đi Hưng Long."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Hyundai Super Aero City (540 SL-2004) CNG",
+      "Transinco 1-5Auto Newcity B55 CNG - TC từ tuyến 53",
+      "Samco City I.47 BGQ5-1 (tăng cường từ tuyến 14)",
+      "Samco City Hi-Class I.51 CNG BGC3",
+      "Samco City H.68 CNG BF4, BF4-1, BFC-1"
+    ],
+    "page": 1,
+    "number": "10",
+    "archive": [
+      "Bến xe Chợ Lớn - Cầu Ông Thìn (1)",
+      "(Buýt nhanh) Bến xe Miền Tây - Bến xe Miền Đông (2)",
+      "(Buýt nhanh) Ký túc xá Đại học Quốc gia - Bến xe Miền Tây (3)",
+      "Đại học Quốc gia - Bến xe Miền Tây (4) (5)"
+    ],
+    "name": "Đại học Quốc gia – Bến xe Miền Tây",
+    "voice": "Tuyến xe từ Đại học Quốc gia, đi Bến xe Miền Tây."
+  },
+  {
+    "cars": [
+      "Daihatsu Citivan",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco B.LS.01 (BG1, BG7)",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City I.47 BGQ5-1, BGQ6"
+    ],
+    "page": 1,
+    "number": "11",
+    "archive": [
+      "Sài Gòn - (Chợ An Đông) - Đầm Sen (1)",
+      "Bến Thành - (Chợ An Đông) - Đầm Sen (2)",
+      "Thảo Điền - (Hầm Thủ Thiêm) - Bến Thành - Đầm Sen (3)",
+      "Bến Thành (Bến xe buýt Sài Gòn) - (Chợ An Đông - ĐHSP TPHCM) - Đầm Sen (3)"
+    ],
+    "name": "Bến Thành (Bến xe buýt Sài Gòn) – (Chợ An Đông – ĐHSP TPHCM) – Đầm Sen",
+    "voice": "Tuyến xe từ Bến Thành (Bến xe buýt Sài Gòn), đi (Chợ An Đông, đi đại học sư phạm TPHCM), đi Đầm Sen."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Transinco 1-5Auto Daewoo B80 (?)",
+      "Tracomeco HCM B80",
+      "Transinco Bahai CA B80"
+    ],
+    "page": 1,
+    "number": "12",
+    "archive": [
+      "Bến Thành - Thác Giang Điền"
+    ],
+    "name": "Bến Thành – Thác Giang Điền",
+    "voice": "Tuyến xe từ Bến Thành, đi Thác Giang Điền."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Tracomeco HCM B80",
+      "Samco City I.40 BGP7",
+      "Samco City I.47 BGQ5-1",
+      "Samco City I.40 CNG BGP6"
+    ],
+    "page": 1,
+    "number": "13",
+    "archive": [
+      "(Buýt nhanh)",
+      "Sài Gòn – Củ Chi – Phước Thạnh (1)",
+      "Sài Gòn - Củ Chi (1)",
+      "Bến Thành - Củ Chi (2)",
+      "Bến Thành - Bến xe Củ Chi (3)",
+      "Công viên 23/9 - Bến xe Củ Chi (4)",
+      "Bến xe buýt Sài Gòn - Bến xe Củ Chi (5)"
+    ],
+    "name": "Bến xe buýt Sài Gòn – Bến xe Củ Chi",
+    "voice": "Tuyến xe từ Bến xe buýt Sài Gòn, đi Bến xe Củ Chi."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A (53N-3382)",
+      "Transinco 1-5Auto AC B80C",
+      "Tracomeco HCM B80",
+      "Hyundai Super Aero City (540 SL)",
+      "Hyundai Super Aero City CNG - 2004",
+      "Hyundai New Super Aero City (NSAC) CNG",
+      "Hyundai New Super Aero City Facelift CNG",
+      "Hyundai New Super Aero City Low Entry Facelift CNG",
+      "Hyundai New Super Aero City Low Entry CNG",
+      "Samco City I.47 BGQ5-1",
+      "Kim Long B55D KLMH835CT Euro 5"
+    ],
+    "page": 1,
+    "number": "14",
+    "archive": [
+      "Bến xe Miền Đông - 3 tháng 2 - Bến xe Miền Tây",
+      "Bến xe Miền Đông - (Nguyễn Đình Chiểu) - 3 tháng 2 - Bến xe Miền Tây (2)"
+    ],
+    "name": "Bến xe Miền Đông – (Nguyễn Đình Chiểu) – 3 tháng 2 – Bến xe Miền Tây",
+    "voice": "Tuyến xe từ Bến xe Miền Đông, đi (Nguyễn Đình Chiểu), đi 3 tháng 2, đi Bến xe Miền Tây."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "Samco City I.30 BGP8, Samco City I.40 BGP7",
+      "KimLong B30EV KLMH659ECT"
+    ],
+    "page": 2,
+    "number": "15",
+    "archive": [
+      "Phú Định - Bình Trị Đông (1)",
+      "Phú Định - Đầm Sen (2)"
+    ],
+    "name": "Phú Định – Đầm Sen",
+    "voice": "Tuyến xe từ Phú Định, đi Đầm Sen."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "Thaco Garden TB79CT B47",
+      "Samco City Hi Class I.40, I.47",
+      "Tracomeco Citybus80 B40H",
+      "Golden Dragon B55 XML6845J15C",
+      "Kim Long B60-EV KLMH865ECT"
+    ],
+    "page": 2,
+    "number": "16",
+    "archive": [
+      "Trước 2015",
+      "Bến xe Chợ Lớn - Tân Khai - Bình Trị Đông (1)",
+      "Bến xe Chợ Lớn - Bình Trị Đông (2)",
+      "2015 - nay",
+      "Bến xe buýt Chợ Lớn - Bến xe buýt Tân Phú (3)"
+    ],
+    "name": "Bến xe buýt Chợ Lớn – Bến xe buýt Tân Phú",
+    "voice": "Tuyến xe từ Bến xe buýt Chợ Lớn, đi Bến xe buýt Tân Phú."
+  },
+  {
+    "cars": [
+      "Daihatsu Citivan",
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "Transinco Bahai (3-2Auto) AH B40"
+    ],
+    "page": 2,
+    "number": "17",
+    "archive": [
+      "1996 - 2003:",
+      "Bến Thành - Bến xe Chợ Lớn (1)",
+      "2004 - 2020:",
+      "Bến xe Chợ Lớn - Dương Bá Trạc (2)",
+      "BX Chợ Lớn - Cư xá Ngân Hàng (3)",
+      "Bến xe Chợ Lớn - Đại học Sài Gòn - Khu chế xuất Tân Thuận (4)",
+      "Bến xe Chợ Lớn - Trường Đại học Công nghệ Sài Gòn - KCX Tân Thuận (5)"
+    ],
+    "name": "Bến xe Chợ Lớn – Trường Đại học Công nghệ Sài Gòn – KCX Tân Thuận",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Trường Đại học Công nghệ Sài Gòn, đi khu chế xuất Tân Thuận."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A (53N-3383)",
+      "Transinco 1-5Auto AC B80C (1) (2) (1.1 - TC)",
+      "Tracomeco HCM B80",
+      "Mercedes Benz B80 CityStar Euro 2 Connector (1 1 TC)"
+    ],
+    "page": 2,
+    "number": "18",
+    "archive": [
+      "Sài Gòn - Gò Vấp - Khu Công viên Phần mềm Quang Trung (1)",
+      "Sài Gòn - Khu Công viên Phần mềm Quang Trung (2)",
+      "Sài Gòn - Khu Công viên Phần mềm Quang Trung - Chợ Hiệp Thành (3)",
+      "Bến Thành - Chợ Hiệp Thành (4)"
+    ],
+    "name": "Bến Thành – Chợ Hiệp Thành",
+    "voice": "Tuyến xe từ Bến Thành, đi Chợ Hiệp Thành."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A (53N-3383)",
+      "Transinco 1-5Auto AC B80C",
+      "Tracomeco HCM B80",
+      "Mercedes Benz B80 CityStar Euro 2 Connector (1.1 - TC)",
+      "Huyndai Super Aero City (540SL) (TC)",
+      "Hyundai Super Aero City CNG - 2004 (TC)",
+      "Hyundai New Super Aero City CNG (TC)",
+      "Hyundai New Super Aero City Facelift CNG (1) (2) (TC)",
+      "Hyundai New Super Aero City Low Entry Facelift CNG (TC)",
+      "Hyundai New Super Aero City Low Entry CNG (TC)",
+      "Tracomeco B70 CNG (TC)",
+      "Samco City I.47 BGQ5-1",
+      "Samco City H.68 CNG BF4, BF4-1",
+      "Samco City H.75 CNG BF2 (TC)",
+      "Foton AUV J6105C6BCB (B70) CNG"
+    ],
+    "page": 2,
+    "number": "19",
+    "archive": [
+      "Sài Gòn - Bình Phước",
+      "Sài Gòn - Bình Phước - KCX Linh Trung",
+      "Sài Gòn - KCX Linh Trung",
+      "Sài Gòn - KCX Linh Trung - KDL Suối Tiên (1)",
+      "Bến Thành - KCX Linh Trung - Đại học Quốc gia (2)"
+    ],
+    "name": "Bến Thành – KCX Linh Trung – Đại học Quốc gia",
+    "voice": "Tuyến xe từ Bến Thành, đi khu chế xuất Linh Trung, đi Đại học Quốc gia."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa su)",
+      "Transinco 1-5Auto AC B80A (53N-3383)",
+      "Transinco 1-5Auto AC B80C",
+      "Tracomeco HCM B80",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco Bahai HC B40A-1",
+      "Huyndai Chorus",
+      "Samco City D.65",
+      "Samco City I.40 BGP7",
+      "Transinco Bahai (3-2Auto) HC B40-2D"
+    ],
+    "page": 2,
+    "number": "20",
+    "archive": [
+      "Bến Thành - Mũi Nhà Bè (1)",
+      "Bến Thành - Nhà Bè (2)"
+    ],
+    "name": "Bến Thành – Nhà Bè",
+    "voice": "Tuyến xe từ Bến Thành, đi Nhà Bè."
+  },
+  {
+    "cars": [
+      "Renault Goélette",
+      "Phuong Trinh 12A (Đa-su)"
+    ],
+    "page": 2,
+    "number": "21",
+    "archive": [
+      "Bến xe Chợ Lớn - (Chợ Tân Bình - An Sương) - Hóc Môn"
+    ],
+    "name": "Bến xe Chợ Lớn – (Chợ Tân Bình – An Sương) – Hóc Môn",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi (Chợ Tân Bình, đi An Sương), đi Hóc Môn."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai HC B40A-1",
+      "Samco City I.47 BGQ5-1",
+      "Kim Long B30EV KLMH659ECT"
+    ],
+    "page": 2,
+    "number": "22",
+    "archive": [
+      "Tân Túc - Chợ đầu mối Bình Điền - Bến xe Quận 8 (1)",
+      "Bến xe Quận 8 - Khu Công Nghiệp Lê Minh Xuân (2)",
+      "Bến xe Quận 8 - Khu công nghiệp Lê Minh Xuân (Bến xe Buýt Lê Minh Xuân) (3)"
+    ],
+    "name": "Bến xe Quận 8 – Khu công nghiệp Lê Minh Xuân (Bến xe Buýt Lê Minh Xuân)",
+    "voice": "Tuyến xe từ Bến xe Quận 8, đi Khu công nghiệp Lê Minh Xuân (Bến xe Buýt Lê Minh Xuân)."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai HC B40A-1",
+      "Samco BG7/BG7w",
+      "Samco City I.47 BGQ5-1",
+      "Kim Long B60EV KLMH852ECT"
+    ],
+    "page": 2,
+    "number": "23",
+    "archive": [
+      "Xuân Thới Thượng - Bà Điểm - Chợ Lớn",
+      "Bến xe Chợ Lớn (B) - Ngã 3 Giồng (1)",
+      "Bến xe Chợ Lớn (B) - Ngã 3 Giồng - Cầu Lớn (2)"
+    ],
+    "name": "Bến xe Chợ Lớn (B) – Ngã 3 Giồng – Cầu Lớn",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn (B), đi Ngã 3 Giồng, đi Cầu Lớn."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Huyndai Super Aero City (540SL)/CNG",
+      "Tracomeco HCM B80",
+      "Huyndai Super Aero City (540SL)",
+      "Transinco 1-5Auto Higer B80KL",
+      "Kim Long B60EV KLMH852ECT"
+    ],
+    "page": 2,
+    "number": "24",
+    "archive": [
+      "Bến xe Miền Đông - (An Sương) - Hóc Môn (1) (Bến xe buýt HTX 19/5)",
+      "Bến xe Miền Đông - (CVPM Quang Trung) - Bến xe buýt Hóc Môn (2)"
+    ],
+    "name": "Bến xe Miền Đông – (CVPM Quang Trung) – Bến xe buýt Hóc Môn",
+    "voice": "Tuyến xe từ Bến xe Miền Đông, đi (công viên phần mềm Quang Trung), đi Bến xe buýt Hóc Môn."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "NGT County Limousine BUS40LB-D",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "Tracomeco Starbus B55H4",
+      "Kim Long B60EV KLMH852ECT"
+    ],
+    "page": 2,
+    "number": "25",
+    "archive": [
+      "Bến xe Quận 8 - Bình Trị Đông (1)",
+      "Bến xe Quận 8 - KDC Vĩnh Lộc A (2)"
+    ],
+    "name": "Bến xe Quận 8 – KDC Vĩnh Lộc A",
+    "voice": "Tuyến xe từ Bến xe Quận 8, đi khu dân cư Vĩnh Lộc A."
+  },
+  {
+    "cars": [
+      "DAF Berkhof MB200",
+      "Daihatsu Citivan (53U-1XXX)",
+      "Transinco 1-5auto HC B40A-1",
+      "Transinco 1-5Auto AC B80A (xe buýt cửa sổ bo góc)",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco B.LS.01 (BG1, BG7)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80C"
+    ],
+    "page": 2,
+    "number": "26",
+    "archive": [
+      "Sài Gòn - Bến xe Miền Đông (1)",
+      "Bến Thành - (Thảo Cầm Viên - Cầu Băng Ky) - Bến xe Miền Đông (2)",
+      "BX Miền Đông - Ngã ba Bầu (3)",
+      "BX Miền Đông - (Hiệp Thành) - BX An Sương (4)"
+    ],
+    "name": "Bến xe Miền Đông – (Hiệp Thành) – Bến xe An Sương",
+    "voice": "Tuyến xe từ Bến xe Miền Đông, đi (Hiệp Thành), đi Bến xe An Sương."
+  },
+  {
+    "cars": [
+      "DAF Berkhof MB200",
+      "Mercedes Benz B80 CityStar Euro 2 Connector",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Transinco 1-5Auto AC B80A/B80C (xe buýt cửa sổ bo góc)",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City H.68 CNG BF4, BF4-1, BFC-1",
+      "Kim Long B60EV KLMH810ECT"
+    ],
+    "page": 2,
+    "number": "27",
+    "archive": [
+      "Sài Gòn - Âu Cơ - BX An Sương (1)",
+      "Bến Thành - Âu Cơ - (Bàu Cát) - BX An Sương (2)",
+      "Bến Thành - (Bùi Thị Xuân) - Âu Cơ - (Bàu Cát) - BX An Sương (3)",
+      "Bến Thành - Âu Cơ - (Lý Thường Kiệt) - BX An Sương (4)",
+      "Bến Thành - Âu Cơ - BX An Sương (5)",
+      "Bến xe buýt Sài Gòn (Công viên 23/9) - Âu Cơ - BX An Sương (6)"
+    ],
+    "name": "Bến xe buýt Sài Gòn (Công viên 23/9) – Âu Cơ – Bến xe An Sương",
+    "voice": "Tuyến xe từ Bến xe buýt Sài Gòn (Công viên 23/9), đi Âu Cơ, đi Bến xe An Sương."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco B.LS.01 (BG1, BG7)",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "KimLong B30EV KLMH654ECT"
+    ],
+    "page": 2,
+    "number": "28",
+    "archive": [
+      "Sài Gòn - Tân Sơn Nhất (1)",
+      "Bến Thành - Sân bay Tân Sơn Nhất (2)",
+      "Bến Thành - Chợ Xuân Thới Thượng (3)",
+      "Bến xe buýt Sài Gòn - Chợ Xuân Thới Thượng (4)"
+    ],
+    "name": "Bến xe buýt Sài Gòn – Chợ Xuân Thới Thượng",
+    "voice": "Tuyến xe từ Bến xe buýt Sài Gòn, đi Chợ Xuân Thới Thượng."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Samco BG7, BG7w",
+      "Golden Dragon B55 XML6845J15C",
+      "KimLong B60EV KLMH865ECT"
+    ],
+    "page": 2,
+    "number": "29",
+    "archive": [
+      "Phà Cát Lái - Chung cư Bình Trưng - Ngã Tư Bình Thái - Chợ đầu mối Tam Bình (1)",
+      "Bến phà Cát Lái - Chợ đầu mối Tam Bình (2)",
+      "Phà Cát Lái - Chợ đầu mối nông sản Thủ Đức (3)",
+      "Phà Cát Lái (Bãi đậu xe trên đường A1) - Chợ đầu mối nông sản Thủ Đức (4)"
+    ],
+    "name": "Phà Cát Lái (Bãi đậu xe trên đường A1) – Chợ đầu mối nông sản Thủ Đức",
+    "voice": "Tuyến xe từ Phà Cát Lái (Bãi đậu xe trên đường A1), đi Chợ đầu mối nông sản Thủ Đức."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco B.LS.01",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Hyundai New Super Aero City F/L CNG",
+      "Samco City H.68 CNG BF4, BF4-1, BFC1 (TC)",
+      "Samco City H.76 Hi-Class CNG BFC-2 (TC)",
+      "KimLong B60EV KLMH852ECT"
+    ],
+    "page": 2,
+    "number": "30",
+    "archive": [
+      "Thảo Điền Quận 2 - Trung tâm Quận 8 (1)",
+      "Thảo Điền - Bến xe buýt Quận 8 (2)",
+      "Chợ Tân Hương - Khu du lịch Suối Tiên (3)",
+      "Chợ Tân Hương - (Lý Tự Trọng) - Đại học Quốc Tế (4)",
+      "Chợ Tân Hương - (Lê Duẩn) - Đại học Quốc Tế (5)",
+      "Chợ Tân Hương - Bến xe buýt Văn Thánh (6)"
+    ],
+    "name": "Chợ Tân Hương – Bến xe buýt Văn Thánh",
+    "voice": "Tuyến xe từ Chợ Tân Hương, đi Bến xe buýt Văn Thánh."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco BG7, BG7w",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City I.40 BGP7, BGP1E4",
+      "KimLong B60EV KLMH852ECT"
+    ],
+    "page": 3,
+    "number": "31",
+    "archive": [
+      "Khu dân cư Tân Quy - Khu dân cư Bình Hòa (Bình Lợi) (1)",
+      "Khu dân cư Tân Quy - Bến Thành - Khu Dân cư Bình Lợi (2)",
+      "Bến xe Miền Đông - Bến Thành - Khu dân cư Tân Quy (3)",
+      "Khu dân cư Tân Quy - Bến Thành - Trường Đại học Văn Lang (4)",
+      "Trường Đại học Tôn Đức Thắng - Bến Thành - Trường Đại học Văn Lang (5)"
+    ],
+    "name": "Trường Đại học Tôn Đức Thắng – Bến Thành – Trường Đại học Văn Lang",
+    "voice": "Tuyến xe từ Trường Đại học Tôn Đức Thắng, đi Bến Thành, đi Trường Đại học Văn Lang."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai HC B40A-1",
+      "Samco BG7",
+      "NGT County Limousine BUS40LB-D",
+      "Samco Cỉty I.51 CNG BGC2",
+      "Vinfast GB8 2TPK02"
+    ],
+    "page": 3,
+    "number": "32",
+    "archive": [
+      "Bến xe Miền Tây - Bến xe Ngã 4 Ga (1)"
+    ],
+    "name": "Bến xe Miền Tây – Bến xe Ngã 4 Ga",
+    "voice": "Tuyến xe từ Bến xe Miền Tây, đi Bến xe Ngã 4 Ga."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Transinco 3-2Auto (Bahai) CA B80",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City H.68 CNG BF4, BF4-1",
+      "Huyndai New Super Aero City CNG",
+      "Huyndai New Super Aero City FaceLift CNG",
+      "Huyndai New Super Aero City Facelift Low-floor CNG",
+      "Huyndai Super Aero City CNG",
+      "Vinfast GB8 2TPK02"
+    ],
+    "page": 3,
+    "number": "33",
+    "archive": [
+      "Chợ đầu mối Tân Xuân - An Sương - Suối Tiên (1)",
+      "An Sương - Suối Tiên - Tân Vạn (2)",
+      "Bến xe An Sương - Khu du lịch Suối Tiên (2)",
+      "Bến xe An Sương - Suối Tiên - Đền Vua Hùng (3)",
+      "Bến xe An Sương - Suối Tiên - Đại học Quốc gia (KTX Khu B) (4)",
+      "Bến xe An Sương - Suối Tiên - Đại học Quốc gia (KTX Khu A) (5)"
+    ],
+    "name": "Bến xe An Sương – Suối Tiên – Đại học Quốc gia (KTX Khu A)",
+    "voice": "Tuyến xe từ Bến xe An Sương, đi Suối Tiên, đi Đại học Quốc gia (ký túc xá Khu A)."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa su)",
+      "Transinco Bahai HC B40A-1",
+      "Huyndai Chorus",
+      "NGT County Limousine BUS40LB-D",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "KimLong B30EV KLMH654ECT",
+      "KimLong B40EV KLMH705ECT"
+    ],
+    "page": 3,
+    "number": "34",
+    "archive": [
+      "Chợ Bến Thành - Khu A Phú Mỹ Hưng (1)",
+      "Bến Thành - Khu A Phú Mỹ Hưng - Trường THPT Tân Phong (2)",
+      "Bến Thành - Khu A Phú Mỹ Hưng - Trường Đại học RMIT (3)",
+      "Bến Thành - Trường Đại học Công nghệ Sài Gòn (4)",
+      "Bến Thành - Bến xe buýt Quận 8 (5)"
+    ],
+    "name": "Bến Thành – Bến xe buýt Quận 8",
+    "voice": "Tuyến xe từ Bến Thành, đi Bến xe buýt Quận 8."
+  },
+  {
+    "cars": [
+      "Suzuki Super Carry Van",
+      "Phuong Trinh 12A (Đa su)",
+      "Transinco Bahai (3-2Auto) AH B40"
+    ],
+    "page": 3,
+    "number": "35",
+    "archive": [
+      "Bến Thành - Phú Mỹ Hưng (1)",
+      "KCN Hiệp Phước - Công ty Xi măng Hạ Long (2)",
+      "Tuyến xe buýt Quận 1 (3)",
+      "Quận 1 - Quận 2 (đầu bến Thảo Điền) (4)"
+    ],
+    "name": "Quận 1 – Quận 2 (đầu bến Thảo Điền)",
+    "voice": "Tuyến xe từ Quận 1, đi Quận 2 (đầu bến Thảo Điền)."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco BG7",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Kim Long B60EV KLMH852ECT"
+    ],
+    "page": 3,
+    "number": "36",
+    "archive": [
+      "Sài Gòn - Thới An (1)",
+      "Bến Thành - Thới An (2)",
+      "Bến xe buýt Sài Gòn – Bến xe Thới An (3)"
+    ],
+    "name": "Bến xe buýt Sài Gòn – Bến xe Thới An",
+    "voice": "Tuyến xe từ Bến xe buýt Sài Gòn, đi Bến xe Thới An."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)"
+    ],
+    "page": 3,
+    "number": "37",
+    "archive": [
+      "Cảng Bến Nghé - Chợ Tân Thuận - Phước Kiểng (1)",
+      "Cảng Bến Nghé - Phước Kiểng (2)",
+      "Cảng Quận 4 (Kho Muối) - Nhơn Đức (3)"
+    ],
+    "name": "Cảng Quận 4 (Kho Muối) – Nhơn Đức",
+    "voice": "Tuyến xe từ Cảng Quận 4 (Kho Muối), đi Nhơn Đức."
+  },
+  {
+    "cars": [
+      "Ford Transit Minibus 2003 - 2004, Iveco Daily 2003",
+      "Daihatsu Citivan",
+      "Transinco 1-5Auto HC B40A-1",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C - TC",
+      "Samco BG7, BG7w - TC",
+      "Samco BB4 (Samco Daewoo B80) - TC",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Vinfast EB6 GPUS01",
+      "Vinfast GB8 2TPK02 (TC)"
+    ],
+    "page": 3,
+    "number": "38",
+    "archive": [
+      "Vòng quanh Công viên Lê Thị Riêng (1)",
+      "KDC Tân Quy - Bến Thành - Công viên Lê Thị Riêng (2)",
+      "KDC Tân Quy - (Sư Vạn Hạnh) - Công viên Đầm Sen (3)",
+      "KDC Tân Quy - (Thành Thái) - Công viên Đầm Sen (4)",
+      "KDC Tân Quy - Bến Thành - Đầm Sen (5)",
+      "KDC Tân Quy - (Cống Quỳnh) - Bến Thành - Đầm Sen (6)"
+    ],
+    "name": "KDC Tân Quy – (Cống Quỳnh) – Bến Thành – Đầm Sen",
+    "voice": "Tuyến xe từ khu dân cư Tân Quy, đi (Cống Quỳnh), đi Bến Thành, đi Đầm Sen."
+  },
+  {
+    "cars": [
+      "Ford Transit Minibus 2003 - 2004, Mercedes-Benz Sprinter 2003, Iveco",
+      "Phuong Trinh 12A (Đa-su)",
+      "Saigonbus B80S",
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "KimLong B30EV KLMH654ECT"
+    ],
+    "page": 3,
+    "number": "39",
+    "archive": [
+      "Tuyến vòng Văn Thánh (1)",
+      "Văn Thánh - Bến xe buýt Chợ Lớn (2)",
+      "Bến Thành - Võ Văn Kiệt - BX Miền Tây (3)"
+    ],
+    "name": "Bến Thành – Võ Văn Kiệt – Bến xe Miền Tây",
+    "voice": "Tuyến xe từ Bến Thành, đi Võ Văn Kiệt, đi Bến xe Miền Tây."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "Samco City I.47 BGQ5-1"
+    ],
+    "page": 3,
+    "number": "40",
+    "archive": [
+      "Bến xe Miền Đông - Bến xe Ngã Tư Ga"
+    ],
+    "name": "Bến xe Miền Đông – Bến xe Ngã Tư Ga",
+    "voice": "Tuyến xe từ Bến xe Miền Đông, đi Bến xe Ngã Tư Ga."
+  },
+  {
+    "cars": [
+      "Daihatsu Citivan",
+      "Transinco 1-5Auto HC B40A-1",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco BG6",
+      "Samco B.LS.01",
+      "Samco City I.40 CNG BGP6",
+      "Transinco 1-5Auto Higer B40KL",
+      "Samco City I.40 BGP7 (2)-",
+      "Golden Dragon B55 XML6845J15C",
+      "KimLong B60EV KLMH865ECT"
+    ],
+    "page": 3,
+    "number": "41",
+    "archive": [
+      "Tuyến vòng Đầm Sen - Bàu Cát (1)",
+      "Đầm Sen - Bến xe An Sương (2)",
+      "Bến xe Miền Tây - Ngã tư Bốn Xã - Bến xe An Sương (3)"
+    ],
+    "name": "Bến xe Miền Tây – Ngã tư Bốn Xã – Bến xe An Sương",
+    "voice": "Tuyến xe từ Bến xe Miền Tây, đi Ngã tư Bốn Xã, đi Bến xe An Sương."
+  },
+  {
+    "cars": [
+      "Samco BB4 (Samco Daewoo B80)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Transinco Bahai (3-2Auto) AH B50-E2"
+    ],
+    "page": 3,
+    "number": "42",
+    "archive": [
+      "Chợ Cầu Muối - (Bến Thành) - Chợ NS Thủ Đức",
+      "Bến Thành - (Chợ Cầu Muối - Bx Miền Đông - QL13) - Chợ Nông sản Thủ Đức"
+    ],
+    "name": "Bến Thành – (Chợ Cầu Muối – Bến xe Miền Đông – QL13) – Chợ Nông sản Thủ Đức",
+    "voice": "Tuyến xe từ Bến Thành, đi (Chợ Cầu Muối, đi Bến xe Miền Đông, đi QL13), đi Chợ Nông sản Thủ Đức."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco BA-HAI AH B55 E3 (?)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.5 (E3) (TC)",
+      "Samco BG7, BG7W",
+      "Samco City I.51 BGQ1E4",
+      "Samco City I.40 BGP7",
+      "Samco City I.40 BGP1E4",
+      "Samco City Hi Class I.40",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Kim Long B30EV KLMH659CT"
+    ],
+    "page": 3,
+    "number": "43",
+    "archive": [
+      "Văn Thánh - Phà Cát Lái (1)",
+      "Bến xe Miền Đông - Phà Cát Lái (2)",
+      "Bến xe Miền Đông - Phà Cát Lái (Bãi đậu xe trên đường A1) (3)"
+    ],
+    "name": "Bến xe Miền Đông – Phà Cát Lái (Bãi đậu xe trên đường A1)",
+    "voice": "Tuyến xe từ Bến xe Miền Đông, đi Phà Cát Lái (Bãi đậu xe trên đường A1)."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto HC B40A-1",
+      "Transinco Bahai HC B40-2D",
+      "NGT County Limousine BUS40LB-D",
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 3,
+    "number": "44",
+    "archive": [
+      "Cảng Quận 4 - Bến Thành - Bình Quới (1)",
+      "Cảng Quận 4 - Bình Quới (2)",
+      "Cảng Quận 4 - Bến Thành - Khu du lịch Bình Quới (3)",
+      "Cảng Quận 4 - Bình Quới (4)"
+    ],
+    "name": "Cảng Quận 4 – Bình Quới",
+    "voice": "Tuyến xe từ Cảng Quận 4, đi Bình Quới."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco BG7, BG7w",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City I.51 CNG BGC2",
+      "Samco City H.68 CNG BF4, BF4-1, BFC-1",
+      "Hyundai New Super Aero City FaceLift CNG (TC)",
+      "Vinfast GB8 2TPK02"
+    ],
+    "page": 3,
+    "number": "45",
+    "archive": [
+      "Bến Thành - Chợ Lớn - Bến xe Quận 8 (1)",
+      "Bến xe buýt Quận 8 - Bến Thành (2)",
+      "Bến xe Quận 8 - Bến Thành - Bến xe Miền Đông (3)",
+      "Đại học Kinh Tế - Bến Thành - Bến xe Miền Đông (4)"
+    ],
+    "name": "Đại học Kinh Tế – Bến Thành – Bến xe Miền Đông",
+    "voice": "Tuyến xe từ Đại học Kinh Tế, đi Bến Thành, đi Bến xe Miền Đông."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "NGT County Limousine BUS40LB-D",
+      "Transinco Bahai HC B40-2D",
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 4,
+    "number": "46",
+    "archive": [
+      "Công Trường Mê Linh - Chợ Xóm Củi - Bến Mễ Cốc (1)",
+      "Văn Thánh - Bến Mễ Cốc (2)",
+      "Bến Thành - Bến Mễ Cốc (3)",
+      "Cảng Quận 4 - Bến Thành - Bến Mễ Cốc (4)",
+      "Công viên Tôn Thất Thuyết - Bến Mễ Cốc (5)"
+    ],
+    "name": "Công viên Tôn Thất Thuyết – Bến Mễ Cốc",
+    "voice": "Tuyến xe từ Công viên Tôn Thất Thuyết, đi Bến Mễ Cốc."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco City I.47 BGQ5-1",
+      "Golden Dragon B55 XML6845J15C",
+      "Kim Long B60-EV KLMH865ECT"
+    ],
+    "page": 4,
+    "number": "47",
+    "archive": [
+      "BX Chợ Lớn - Cầu Ông Thìn - Hưng Long (1)",
+      "Bến xe Chợ Lớn - QL50 - Hưng Long (2)"
+    ],
+    "name": "Bến xe Chợ Lớn – QL50 – Hưng Long",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi QL50, đi Hưng Long."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai HC B40A-1",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco City I.40 BGP7",
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 4,
+    "number": "48",
+    "archive": [
+      "Siêu thị CMC (Tân Bình) - Khu Công nghiệp Vĩnh Lộc - CVPM Quang Trung (1)",
+      "Siêu thị CMC - CVPM Quang Trung (2)",
+      "Siêu thị CMC - CVPM Quang Trung - Chợ Hiệp Thành (3)",
+      "Bến xe buýt Tân Phú - Chợ Hiệp Thành (4)"
+    ],
+    "name": "Bến xe buýt Tân Phú – Chợ Hiệp Thành",
+    "voice": "Tuyến xe từ Bến xe buýt Tân Phú, đi Chợ Hiệp Thành."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto HC B40A-1",
+      "Daihatsu Citivan",
+      "Samco B.ls.01",
+      "Ford Transit Minibus 2003 - 2004, Mercedes-Benz Sprinter 2003, Iveco",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Daewoo Lestar"
+    ],
+    "page": 4,
+    "number": "49",
+    "archive": [
+      "Hồ Kỳ Hòa - Chợ Lớn - Công viên Bình Phú (1)",
+      "Bến Thành - Chợ Lớn - Metro Bình Phú (2)",
+      "Bến Thành - Hồ Kỳ Hòa - Metro Bình Phú (3)",
+      "Suttle Bus: Sân bay Tân Sơn Nhất - Bến Thành (4)"
+    ],
+    "name": "Sân bay Tân Sơn Nhất – Bến Thành",
+    "voice": "Tuyến xe từ Sân bay Tân Sơn Nhất, đi Bến Thành."
+  },
+  {
+    "cars": [
+      "Ford Transit Minibus 2003 - 2004, Mercedes-Benz Sprinter 2003, Iveco",
+      "Samco BG7, BG7w",
+      "Ford Transit Minibus",
+      "Iveco Mekong Star",
+      "Mercedes-Benz B80 CityStar Euro 2 Connector (2) (S07, S08)",
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Samco City I.51 CNG BGC2 (chính)",
+      "Samco City H.68 CNG BF4, BF4-1, BFC1"
+    ],
+    "page": 4,
+    "number": "50",
+    "archive": [
+      "Đại học Bách Khoa - Bến Thành - (Đại học Ngân Hàng) - Đại học KHTN (S08)",
+      "Đại học Bách Khoa - Điện Biên Phủ - Đại học KHTN (S07)",
+      "Văn Thánh - Ngã Năm Chú Ỉa - Tân Sơn Nhất (1)",
+      "Văn Thánh - (Công viên Gia Định) - Tân Sơn Nhất (2)",
+      "Đại học Bách Khoa - Bến Thành - Đại học Quốc gia (3)",
+      "Đại học Bách Khoa - Đại học Quốc gia (4)"
+    ],
+    "name": "Đại học Bách Khoa – Đại học Quốc gia",
+    "voice": "Tuyến xe từ Đại học Bách Khoa, đi Đại học Quốc gia."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "Samco City I.47 BGQ5-1 (TC)"
+    ],
+    "page": 4,
+    "number": "51",
+    "archive": [
+      "Bến xe Miền Đông - Chung cư Miếu Nổi (1)",
+      "Bến xe Miền Đông - Bảy Hiền - Bàu Cát (2)",
+      "Bến xe Miền Đông - Chợ Bàu Cát - Bình Hưng Hòa (2)",
+      "Bến xe Miền Đông - Bình Hưng Hòa (3)"
+    ],
+    "name": "Bến xe Miền Đông – Bình Hưng Hòa",
+    "voice": "Tuyến xe từ Bến xe Miền Đông, đi Bình Hưng Hòa."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Ford Transit Minibus 2003 - 2004, Mercedes-Benz Sprinter 2003, Iveco",
+      "Mercedes-Benz B80 CityStar Euro 2 Connector (2) (S09)",
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Samco City I.51 CNG BGC2",
+      "Samco City H.68 CNG BFC1"
+    ],
+    "page": 4,
+    "number": "52",
+    "archive": [
+      "Ga Trực thăng - Chợ Bình Hưng Hòa (1)",
+      "Ga Trực Thăng - Bình Hưng Hòa (2)",
+      "Đại học Quốc tế - Hồ Con Rùa (S09)",
+      "Bến Thành - Đại học Khoa học Tự nhiên (3) (từ tuyến S09)",
+      "Bến Thành - Đại học Quốc tế (4)"
+    ],
+    "name": "Bến Thành – Đại học Quốc tế",
+    "voice": "Tuyến xe từ Bến Thành, đi Đại học Quốc tế."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz Sprinter 2003, Iveco Daily 2003",
+      "Transinco 1-5auto HC B40A-1",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C (2 TC)",
+      "Transinco 1-5Auto Newcity B55 CNG",
+      "Samco City H.68 CNG BF4 (TC)",
+      "Vinfast GB8 2TPK02"
+    ],
+    "page": 4,
+    "number": "53",
+    "archive": [
+      "Bến Thành – Hàm Tử – Chợ Lớn (1)",
+      "--------",
+      "Khánh Hội - Trần Văn Kiều (1)",
+      "Lê Hồng Phong - Thủ Đức (Trạm xe Cầu Ngang) (2) (Tuyến S12)",
+      "Lê Hồng Phong - Thủ Đức (Đại học Ngân Hàng) (3)",
+      "Lê Hồng Phong - (Nguyễn Văn Bá) - Đại học Quốc gia (KTX khu A) (4)",
+      "Lê Hồng Phong - (Xa lộ Hà Nội) - Đại học Quốc gia (KTX khu A) (5)",
+      "Lê Hồng Phong - Đại học Quốc gia (KTX khu B) (6)"
+    ],
+    "name": "Lê Hồng Phong – Đại học Quốc gia (KTX khu B)",
+    "voice": "Tuyến xe từ Lê Hồng Phong, đi Đại học Quốc gia (ký túc xá khu B)."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Samco BG7",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Transinco Bahai (3-2Auto) AH B40",
+      "Samco City I.47 BGQ5-1 (TC từ HTX 19/5)"
+    ],
+    "page": 4,
+    "number": "54",
+    "archive": [
+      "Bến xe Miền Đông - Bến xe Chợ Lớn"
+    ],
+    "name": "Bến xe Miền Đông – Bến xe Chợ Lớn",
+    "voice": "Tuyến xe từ Bến xe Miền Đông, đi Bến xe Chợ Lớn."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco City H.68 CNG BF4, BF4-1, BFC1",
+      "KimLong B60EV KLMH852ECT"
+    ],
+    "page": 4,
+    "number": "55",
+    "archive": [
+      "Công viên Phần mềm Quang Trung - Chợ Nhỏ (Quận 9) (1)",
+      "Công viên Phần mềm Quang Trung - Khu Công nghệ Cao Quận 9 (2)",
+      "Công viên Phần mềm Quang Trung - Khu Công nghệ Cao - Bến xe Miền Đông mới (3)",
+      "Công viên Phần mềm Quang Trung - Bến xe buýt Văn Thánh (4)"
+    ],
+    "name": "Công viên Phần mềm Quang Trung – Bến xe buýt Văn Thánh",
+    "voice": "Tuyến xe từ Công viên Phần mềm Quang Trung, đi Bến xe buýt Văn Thánh."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A (Cửa sổ bo góc)",
+      "Transinco 1-5Auto AC B80C",
+      "Transinco 1-5Auto HCM B80 TQ",
+      "Tracomeco HCM B80",
+      "Daewoo BS106",
+      "Hyundai Super Aero City (540 SL)",
+      "Transinco 1-5Auto Newcity B55"
+    ],
+    "page": 4,
+    "number": "56",
+    "archive": [
+      "BX Chợ Lớn - Trường Đại học Giao thông Vận tải (1)",
+      "BX Chợ Lớn - Trường Đại học Giao thông Vận tải (KTX Đại học Sư phạm Kỹ Thuật) (2)",
+      "Bến xe buýt Chợ Lớn - (Trường Đại học GTVT) - Bến xe Miền Đông mới (3)"
+    ],
+    "name": "Bến xe buýt Chợ Lớn – (Trường Đại học GTVT) – Bến xe Miền Đông mới",
+    "voice": "Tuyến xe từ Bến xe buýt Chợ Lớn, đi (Trường Đại học GTVT), đi Bến xe Miền Đông mới."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.5",
+      "Tracomeco Starbus B55H4",
+      "Thaco Garden TB79CT B47",
+      "Golden Dragon B55 XML6845J15C",
+      "KimLong B60EV KLMH865ECT"
+    ],
+    "page": 4,
+    "number": "57",
+    "archive": [
+      "Chợ Thủ Đức - Coopmart - Chợ Phước Bình",
+      "Chợ Phước Bình - Bến đò Bình Quới (1)",
+      "Chợ Phước Bình - Trường THPT Hiệp Bình (2)"
+    ],
+    "name": "Chợ Phước Bình – Trường THPT Hiệp Bình",
+    "voice": "Tuyến xe từ Chợ Phước Bình, đi Trường trung học phổ thông Hiệp Bình."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Samco City I.40 BGP7",
+      "KimLong B30EV KLMH654ECT"
+    ],
+    "page": 4,
+    "number": "58",
+    "archive": [
+      "BX. Ngã Tư Ga - Bình Mỹ (1)",
+      "BX. Ngã Tư Ga - KCN Đông Nam (2)"
+    ],
+    "name": "Bến xe Ngã Tư Ga – KCN Đông Nam",
+    "voice": "Tuyến xe từ Bến xe Ngã Tư Ga, đi khu công nghiệp Đông Nam."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A (cửa sổ bo góc)",
+      "Transinco 1-5Auto AC B80C",
+      "Samco BG4, BG7, BG7w",
+      "Samco City I.47 BGQ6",
+      "Samco City I.51 BGQ1E4"
+    ],
+    "page": 4,
+    "number": "59",
+    "archive": [
+      "BX Quận 8 - (Nguyễn Văn Linh) - Lăng Cha Cả - Ngã Tư Ga (1)",
+      "BX Quận 8 - (Châu Văn Liêm) - Lăng Cha Cả - Ngã Tư Ga (2) (2007 - 2010)",
+      "BX Quận 8 - Lằng Cha Cả - Ngã Tư Ga (3)",
+      "Bến xe Quận 8 - Bến xe Ngã Tư Ga (4)"
+    ],
+    "name": "Bến xe Quận 8 – Bến xe Ngã Tư Ga",
+    "voice": "Tuyến xe từ Bến xe Quận 8, đi Bến xe Ngã Tư Ga."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco BG7, BG7w",
+      "Samco City I.47 BGQ5-1"
+    ],
+    "page": 4,
+    "number": "60",
+    "archive": [
+      "BX An Sương - KCN Vĩnh Lộc - KCN Lê Minh Xuân (1)",
+      "Bến xe An Sương - KCN Lê Minh Xuân (2)",
+      "(Đã ngừng hoạt động)"
+    ],
+    "name": "Bến xe An Sương – KCN Lê Minh Xuân",
+    "tag": "đã ngừng theo bảng",
+    "voice": "Tuyến xe từ Bến xe An Sương, đi khu công nghiệp Lê Minh Xuân. đã ngừng theo bảng"
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "Thaco Garden TB79CT B47",
+      "Golden Dragon B55 XML6845J15C",
+      "KimLong B60EV KLMH865ECT"
+    ],
+    "page": 4,
+    "number": "61",
+    "archive": [
+      "Bến xe Miền Tây - KCN Lê Minh Xuân (1)",
+      "Bến xe Chợ Lớn - KCN Lê Minh Xuân (2)",
+      "Bến xe Chợ Lớn - KCN Lê Minh Xuân (Bến xe buýt Lê Minh Xuân) (3)"
+    ],
+    "name": "Bến xe Chợ Lớn – KCN Lê Minh Xuân (Bến xe buýt Lê Minh Xuân)",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi khu công nghiệp Lê Minh Xuân (Bến xe buýt Lê Minh Xuân)."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco BG7, BG7w",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "KimLong B30EV KLMH659ECT"
+    ],
+    "page": 4,
+    "number": "62",
+    "archive": [
+      "Bến xe Quận 8 - Đầm Sen - Bà Quẹo (1)",
+      "Bến xe Quận 8 - Bà Quẹo - Làng Hoa Gò Vấp (2)",
+      "Bến xe Quận 8 - (Phan Huy Ích) - Thới An (3)",
+      "Bến xe Quận 8 - (Nguyễn Văn Quá) - Thới An (4),"
+    ],
+    "name": "Bến xe Quận 8 – (Nguyễn Văn Quá) – Thới An",
+    "tag": "KimLong B30EV",
+    "voice": "Tuyến xe từ Bến xe Quận 8, đi (Nguyễn Văn Quá), đi Thới An. KimLong B30EV"
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto HC B40A-1",
+      "Huyndai Chorus, Asia - Kia Combi 2002, Mudan Coaster/Mudan 4x2",
+      "Samco City I.40 BGP7"
+    ],
+    "page": 5,
+    "number": "63",
+    "archive": [
+      "Bến xe Miền Tây - Vĩnh Lộc B (1)",
+      "An Thới Đông - Tam Thôn Hiệp (2)",
+      "Bến xe Củ Chi - Phân hiệu II Trường Quân sự Thành phố - Địa đạo Bến Đình (3)"
+    ],
+    "name": "Bến xe Củ Chi – Phân hiệu II Trường Quân sự Thành phố – Địa đạo Bến Đình",
+    "voice": "Tuyến xe từ Bến xe Củ Chi, đi Phân hiệu II Trường Quân sự Thành phố, đi Địa đạo Bến Đình."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco B.LS.01 (BG1)",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Vinfast EB6 GPUS01"
+    ],
+    "page": 5,
+    "number": "64",
+    "archive": [
+      "Bến xe Quận 8 - Đầm Sen - Bà Quẹo (1)",
+      "Bến xe Quận 8 - Bà Quẹo - Làng Hoa Gò Vấp (2)",
+      "Bến xe Quận 8 - (Phan Huy Ích) - Thới An (3)",
+      "Bến xe Quận 8 - (Nguyễn Văn Quá) - Thới An (4)"
+    ],
+    "name": "Bến xe Quận 8 – (Nguyễn Văn Quá) – Thới An",
+    "tag": "VinFast EB6",
+    "voice": "Tuyến xe từ Bến xe Quận 8, đi (Nguyễn Văn Quá), đi Thới An. VinFast EB6"
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Tracomeco HCM B80",
+      "Transinco 1-5Auto Higer B80KL",
+      "Samco City I.47 BGQ5-1",
+      "Samco City H.68 CNG BF4, BF4-1 (2-TC)",
+      "Samco City Hi Class I.50",
+      "Thaco Garden TB79CT B47",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "KimLong B60EV KLMH910ECT"
+    ],
+    "page": 5,
+    "number": "65",
+    "archive": [
+      "Bến Thành - CMT8 - Bến xe An Sương",
+      "Bến Thành - (Huyền Trân Công Chúa) - CMT8 - Bến xe An Sương (2)"
+    ],
+    "name": "Bến Thành – (Huyền Trân Công Chúa) – CMT8 – Bến xe An Sương",
+    "voice": "Tuyến xe từ Bến Thành, đi (Huyền Trân Công Chúa), đi Cách mạng tháng tám, đi Bến xe An Sương."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Tracomeco HCM B80",
+      "Transinco 3-2Auto (Bahai) CA B80",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Transinco 1-5Auto Higer B80KL",
+      "Samco City H.68 CNG BF4, BF4-1"
+    ],
+    "page": 5,
+    "number": "66",
+    "archive": [
+      "BX Chợ Lớn - BX. An Sương"
+    ],
+    "name": "Bến xe Chợ Lớn – Bến xe An Sương",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Bến xe An Sương."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Phuong Trinh 12A (Đa-su)",
+      "Tracomeco Starbus B55H4",
+      "KimLong B30EV KLMH654ECT"
+    ],
+    "page": 5,
+    "number": "67",
+    "archive": [
+      "Phước Thạnh - Đền Bến Dược (1)",
+      "Bến xe Miền Đông cũ - Bến xe Miền Đông mới (2)"
+    ],
+    "name": "Bến xe Miền Đông cũ – Bến xe Miền Đông mới",
+    "voice": "Tuyến xe từ Bến xe Miền Đông cũ, đi Bến xe Miền Đông mới."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C (1) - TC",
+      "Samco City I.51 BGQ1E4 - TC",
+      "Golden Dragon B55 XML6845J15C",
+      "KimLong B60EV KLMH865ECT"
+    ],
+    "page": 5,
+    "number": "68",
+    "archive": [
+      "Bến xe Chợ Lớn - Cầu Chữ Y - Quận 7 (1)",
+      "BX Chợ Lớn - Cầu Chữ Y - KCX Tân Thuận (2)",
+      "Bến xe Chợ Lớn - Trường Đại học Tài chính Marketing (3)"
+    ],
+    "name": "Bến xe Chợ Lớn – Trường Đại học Tài chính Marketing",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Trường Đại học Tài chính Marketing."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco BG4, BG7, BG7w",
+      "Samco City I.51 BGQ1E4"
+    ],
+    "page": 5,
+    "number": "69",
+    "archive": [
+      "Bến Thành - Đầm Sen - Bình Hưng Hòa (1)",
+      "Bến Thành - Đầm Sen - KCN Tân Bình (2)",
+      "Bến Thành - KCN Tân Bình (3)",
+      "Công viên 23/9 - KCN Tân Bình (4)",
+      "Bến xe buýt Sài Gòn - Bến xe buýt Tân Phú (5)",
+      "Bến xe buýt Sài Gòn - Khu dân cư Vĩnh Lộc (6)"
+    ],
+    "name": "Bến xe buýt Sài Gòn – Khu dân cư Vĩnh Lộc",
+    "voice": "Tuyến xe từ Bến xe buýt Sài Gòn, đi Khu dân cư Vĩnh Lộc."
+  },
+  {
+    "cars": [
+      "Samco B.LS.01",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C (1.1) - (1)-TC",
+      "Tracomeco HCM B80",
+      "Samco City I.40 BGP7",
+      "Kim Long B30EV KLMH659ECT"
+    ],
+    "page": 5,
+    "number": "70",
+    "archive": [
+      "Maximark Cộng Hòa - (Trường Chinh) - KCN Tân Bình - Chợ Xuân Thới Thượng (1)",
+      "Tân Quy - Bến Súc (2)"
+    ],
+    "name": "Tân Quy – Bến Súc",
+    "voice": "Tuyến xe từ Tân Quy, đi Bến Súc."
+  },
+  {
+    "cars": [
+      "Samco BG7, BG7w",
+      "Transinco 1-5auto HC B40A-1",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco City I.30 BGP8",
+      "Samco City I.40 BGP7",
+      "KimLong B30EV KLMH654ECT"
+    ],
+    "page": 5,
+    "number": "71",
+    "archive": [
+      "BX An Sương - Phật Cô Đơn"
+    ],
+    "name": "Bến xe An Sương – Phật Cô Đơn",
+    "voice": "Tuyến xe từ Bến xe An Sương, đi Phật Cô Đơn."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80C",
+      "Transinco 1-5Auto AC B80A (xe buýt cửa sổ bo góc)",
+      "Phuong Trinh 12A (Đa su)",
+      "Huyndai Chorus",
+      "Transinco 1-5Auto HC B40A-1",
+      "Samco City I.47 BGQ6",
+      "Samco City I.51 Diesel"
+    ],
+    "page": 5,
+    "number": "72",
+    "archive": [
+      "Bến Thành - KCN Hiệp Phước (1)",
+      "Bến Thành - Hiệp Phước (2)",
+      "Công viên 23/9 - Hiệp Phước (3)",
+      "Bến xe buýt Sài Gòn - Hiệp Phước (4)"
+    ],
+    "name": "Bến xe buýt Sài Gòn – Hiệp Phước",
+    "voice": "Tuyến xe từ Bến xe buýt Sài Gòn, đi Hiệp Phước."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Daihasu - Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.5",
+      "Golden Dragon B55 XML6845J15C",
+      "KimLong B60EV KLMH865ECT"
+    ],
+    "page": 5,
+    "number": "73",
+    "archive": [
+      "Chợ Đệm - Chợ Bà Hom - Ngã ba Bà Lát (1)",
+      "Chợ Bình Chánh - Ngã ba Bà Lát (2)",
+      "Chợ Đệm - KCN Lê Minh Xuân (3)",
+      "Chợ Bình Chánh - KCN Lê Minh Xuân (4)",
+      "Chợ Bình Chánh - KCN Lê Minh Xuân (Bến xe buýt Lê Minh Xuân) (5)"
+    ],
+    "name": "Chợ Bình Chánh – KCN Lê Minh Xuân (Bến xe buýt Lê Minh Xuân)",
+    "voice": "Tuyến xe từ Chợ Bình Chánh, đi khu công nghiệp Lê Minh Xuân (Bến xe buýt Lê Minh Xuân)."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Tracomeco HCM B80",
+      "Samco City I.51 CNG BGC2",
+      "KimLong B40EV KLMH810ECT",
+      "KimLong B60EV KLMH865ECT"
+    ],
+    "page": 5,
+    "number": "74",
+    "archive": [
+      "Bến xe Củ Chi - Bến xe An Sương"
+    ],
+    "name": "Bến xe Củ Chi – Bến xe An Sương",
+    "voice": "Tuyến xe từ Bến xe Củ Chi, đi Bến xe An Sương."
+  },
+  {
+    "cars": [
+      "Transinco Bahai HC B40A-1",
+      "NGT County Limousine BUS40LB-D",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0"
+    ],
+    "page": 5,
+    "number": "75",
+    "archive": [
+      "Sài Gòn - Cần Giờ"
+    ],
+    "name": "Sài Gòn – Cần Giờ",
+    "voice": "Tuyến xe từ Sài Gòn, đi Cần Giờ."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Samco City BG2/BG3, BG7",
+      "Samco City I.40 BGP7",
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 5,
+    "number": "76",
+    "archive": [
+      "Suối Tiên - Long Phước (1)",
+      "Long Phước - Suối Tiên - Đền Vua Hùng (2)",
+      "Long Phước - Suối Tiên - Bến xe Miền Đông mới (3)"
+    ],
+    "name": "Long Phước – Suối Tiên – Bến xe Miền Đông mới",
+    "voice": "Tuyến xe từ Long Phước, đi Suối Tiên, đi Bến xe Miền Đông mới."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa su)",
+      "Transinco 1-5Auto HC B40A-1",
+      "NGT County Limousine BUS40LB-D",
+      "Huyndai Chorus, Asia Mudan Coaster, Kia Combi 2002",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "KimLong B30D KLMH599CT"
+    ],
+    "page": 5,
+    "number": "77",
+    "archive": [
+      "Đông Hòa - Cần Thạnh"
+    ],
+    "name": "Đông Hòa – Cần Thạnh",
+    "voice": "Tuyến xe từ Đông Hòa, đi Cần Thạnh."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa su)",
+      "Transinco Bahai HC B40A-1",
+      "Transinco BA-HAI AH B55 E3/Xe buýt hãng Truong Son, Kim Long",
+      "Samco City I.40 BGP7",
+      "Tracomeco Citybus80 B40H",
+      "Thaco Garden TB79CT B47",
+      "Tracomeco Starbus B55H4",
+      "Golden Dragon B55 XML6845J15C",
+      "Kim Long B60-EV KLMH865ECT"
+    ],
+    "page": 5,
+    "number": "78",
+    "archive": [
+      "Thới An - Hóc Môn (1)",
+      "Bến xe buýt Thới An - Ngã ba Giồng - Cầu Lớn (2)"
+    ],
+    "name": "Bến xe buýt Thới An – Ngã ba Giồng – Cầu Lớn",
+    "voice": "Tuyến xe từ Bến xe buýt Thới An, đi Ngã ba Giồng, đi Cầu Lớn."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Tracomeco HCM B80",
+      "Tracomeco Starbus B55H4",
+      "Golden Dragon B55 XML6845J15C",
+      "Kim Long B60-EV KLMH865ECT"
+    ],
+    "page": 6,
+    "number": "79",
+    "archive": [
+      "BX. Củ Chi - Đền Bến Dược - (Dầu Tiếng) (1)",
+      "BX. Củ Chi - Đền Bến Dược (2)",
+      "BX. Củ Chi - Trường THPT Thanh Tuyền (3)"
+    ],
+    "name": "Bến xe Củ Chi – Trường THPT Thanh Tuyền",
+    "voice": "Tuyến xe từ Bến xe Củ Chi, đi Trường trung học phổ thông Thanh Tuyền."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco BG7, BG7w",
+      "Transinco 3-2Auto (Bahai) AH B40",
+      "Daewoo BS090",
+      "Daewoo GDW6901HG",
+      "Transinco 3-2Auto (Bahai) HC B40"
+    ],
+    "page": 6,
+    "number": "80",
+    "archive": [
+      "BX Chợ Lớn - Ba Làng"
+    ],
+    "name": "Bến xe Chợ Lớn – Ba Làng",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Ba Làng."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Tracomeco HCM B80",
+      "Samco City I.47 BGQ5-1",
+      "KimLong B40EV KLMH810ECT"
+    ],
+    "page": 6,
+    "number": "81",
+    "archive": [
+      "BX Chợ Lớn - (Giáp ranh Long An) - Lê Minh Xuân (1)",
+      "Bến xe Chợ Lớn - (Cầu Xáng) - Lê Minh Xuân (2)"
+    ],
+    "name": "Bến xe Chợ Lớn – (Cầu Xáng) – Lê Minh Xuân",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi (Cầu Xáng), đi Lê Minh Xuân."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco B.LS.01,BG7",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Vinfast EB6 GPUS01"
+    ],
+    "page": 6,
+    "number": "82",
+    "archive": [
+      "BX Chợ Lớn - Ngã 3 Tân Quý Tây"
+    ],
+    "name": "Bến xe Chợ Lớn – Ngã 3 Tân Quý Tây",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Ngã 3 Tân Quý Tây."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto HC B40A-1",
+      "Samco City I.40 BGP7"
+    ],
+    "page": 6,
+    "number": "83",
+    "archive": [
+      "BX. Củ Chi - Cầu Thầy Cai - (Hậu Nghĩa)"
+    ],
+    "name": "Bến xe Củ Chi – Cầu Thầy Cai – (Hậu Nghĩa)",
+    "voice": "Tuyến xe từ Bến xe Củ Chi, đi Cầu Thầy Cai, đi (Hậu Nghĩa)."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Daihasu - Đa-su)",
+      "Samco BG7",
+      "Samco City I.47 BGQ5",
+      "Golden Dragon B55 XML6845J15C",
+      "Kim Long B60-EV KLMH865ECT"
+    ],
+    "page": 6,
+    "number": "84",
+    "archive": [
+      "Bến xe Chợ Lớn - Bến Lức (1)",
+      "Bến xe Chợ Lớn - Chợ Đệm (2)",
+      "Bến xe Chợ Lớn - Thị trấn Tân Túc (3)",
+      "Bến xe Chợ Lớn - Tân Túc (4)"
+    ],
+    "name": "Bến xe Chợ Lớn – Tân Túc",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Tân Túc."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco City I.47 BGQ5-1",
+      "Transinco 1-5Auto Higer B60KL",
+      "KimLong B55D KLMH835CT Euro 5"
+    ],
+    "page": 6,
+    "number": "85",
+    "archive": [
+      "BX An Sương - KCN Nhị Xuân - (Hậu Nghĩa) (1)",
+      "BX An Sương - KCN Nhị Xuân (2)"
+    ],
+    "name": "Bến xe An Sương – KCN Nhị Xuân",
+    "voice": "Tuyến xe từ Bến xe An Sương, đi khu công nghiệp Nhị Xuân."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80C",
+      "Transinco 1-5Auto AC B80A (xe buýt cửa sổ bo góc)",
+      "Transinco Bahai (3-2Auto) AH B40",
+      "Golden Dragon B55 XML6845J15C",
+      "KimLong B55D KLMH835CT Euro 5",
+      "Kim Long B60-EV KLMH865ECT"
+    ],
+    "page": 6,
+    "number": "86",
+    "archive": [
+      "Hóc Môn - KCN Nhị Xuân (1)",
+      "Bến Thành - Đại học Tôn Đức Thắng (2)",
+      "Bến Thành – Đại học Tôn Đức Thắng – Cầu Long Kiểng (3)",
+      "Bến Thành - Đại học Tôn Đức Thắng - Nhơn Đức (4)"
+    ],
+    "name": "Bến Thành – Đại học Tôn Đức Thắng – Nhơn Đức",
+    "voice": "Tuyến xe từ Bến Thành, đi Đại học Tôn Đức Thắng, đi Nhơn Đức."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto HC B40A-1",
+      "Samco City I.40 BGP7",
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 6,
+    "number": "87",
+    "archive": [
+      "Củ Chi - An Nhơn Tây"
+    ],
+    "name": "Củ Chi – An Nhơn Tây",
+    "tag": "Kim Long B30EV",
+    "voice": "Tuyến xe từ Củ Chi, đi An Nhơn Tây. Kim Long B30EV"
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.5 (E3)",
+      "Samco BG7 (53N-5333)",
+      "KimLong B60EV KLMH852ECT",
+      "Kim Long B60-EV KLMH865ECT (2 TC)",
+      "KimLong B60EV KLMH909ECT (2 TC)"
+    ],
+    "page": 6,
+    "number": "88",
+    "archive": [
+      "Bến phà Thủ Thiêm - Chợ Long Trường (1)",
+      "Bến phà Thủ Thiêm - Long Phước (2)",
+      "Bến Thành - Chợ Long Phước (3)",
+      "Bến Thành - Chợ Long Phước - (Trường Đại học Luật TP.HCM) (4)"
+    ],
+    "name": "Bến Thành – Chợ Long Phước – (Trường Đại học Luật TP.HCM)",
+    "voice": "Tuyến xe từ Bến Thành, đi Chợ Long Phước, đi (Trường Đại học Luật TP.HCM)."
+  },
+  {
+    "cars": [
+      "Peugeot (Bơ Rô)",
+      "Phuong Trinh 12A (Đa-su)",
+      "Samco City BG2/BG3",
+      "Samco City BG7",
+      "Samco City I.47 BGQ5-1/BGQ6",
+      "KimLong B60EV KLMH852ECT"
+    ],
+    "page": 6,
+    "number": "89",
+    "archive": [
+      "Đức Chính - Mũi Nhà Bè",
+      "Sài Gòn - Mũi Nhà Bè",
+      "-----------",
+      "KCN Bình Chiểu - Chợ đầu mối Nông sản Thủ Đức (1)",
+      "KCN Bình Chiểu - Bệnh viện Đa khoa Thủ Đức (2)",
+      "Bệnh viện Đa khoa Thủ Đức - Trường THPT Hiệp Bình (3)",
+      "Đại học Nông Lâm - Trường THPT Hiệp Bình (4)",
+      "Đại học Nông Lâm - Bến Tàu Hiệp Bình Chánh (5)"
+    ],
+    "name": "Đại học Nông Lâm – Bến Tàu Hiệp Bình Chánh",
+    "voice": "Tuyến xe từ Đại học Nông Lâm, đi Bến Tàu Hiệp Bình Chánh."
+  },
+  {
+    "cars": [
+      "NGT County Limousine BUS40LB-D",
+      "Asia - Kia Combi 2002, Toyota Mudan Coaster",
+      "Huyndai Chorus",
+      "Transinco Bahai (3-2Auto) HC B40-2D",
+      "Kim Long B55D KLMH835CT Euro 5"
+    ],
+    "page": 6,
+    "number": "90",
+    "archive": [
+      "Sài Gòn - Cần Giờ (1)",
+      "Bình Khánh - Cần Thạnh (2)",
+      "Phà Bình Khánh - Cần Thạnh (3)"
+    ],
+    "name": "Phà Bình Khánh – Cần Thạnh",
+    "voice": "Tuyến xe từ Phà Bình Khánh, đi Cần Thạnh."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Samco BG7, BG7w",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Transinco 1-5Auto AC B80C",
+      "Samco City I.47 BGQ5-1, BGQ6,",
+      "Samco City I.51 CNG BGC2, Hi-Class I.51 CNG BGC3"
+    ],
+    "page": 6,
+    "number": "91",
+    "archive": [
+      "Bến xe Miền Tây - Chợ đầu mối Nông sản Thủ Đức"
+    ],
+    "name": "Bến xe Miền Tây – Chợ đầu mối Nông sản Thủ Đức",
+    "voice": "Tuyến xe từ Bến xe Miền Tây, đi Chợ đầu mối Nông sản Thủ Đức."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Daihasu - Đa-su)"
+    ],
+    "page": 6,
+    "number": "92",
+    "archive": [
+      "Bến xe Chợ Lớn - Chợ Bình Chánh"
+    ],
+    "name": "Bến xe Chợ Lớn – Chợ Bình Chánh",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Chợ Bình Chánh."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Samco BG7, BG7w",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City H.68 CNG BF4, BF4-1, BFC-1",
+      "Hyundai New Super Aero City FaceLift CNG (TC)",
+      "Samco City H.76 Hi-Class CNG BFC-2 (TC)",
+      "Vinfast GB8 2TPK02"
+    ],
+    "page": 6,
+    "number": "93",
+    "archive": [
+      "Bến Thành - Thủ Đức (Trạm xe Cầu Ngang) (1)",
+      "Bến Thành - KCX Linh Trung (2)",
+      "Bến Thành - Đại học Nông Lâm (3)",
+      "Bến Thành - Bến xe Miền Đông mới (4)",
+      "Bến xe buýt Sài Gòn - Bến xe Miền Đông mới (5)"
+    ],
+    "name": "Bến xe buýt Sài Gòn – Bến xe Miền Đông mới",
+    "voice": "Tuyến xe từ Bến xe buýt Sài Gòn, đi Bến xe Miền Đông mới."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Tracomeco HCM B80",
+      "Transinco HCM B80 TQ",
+      "Huyndai Super Aero City (540SL)/CNG",
+      "Samco City I.40 BGP7",
+      "Samco City I.47 BGQ5-1",
+      "Samco City I.40 CNG BGP6",
+      "Samco City I.51 BGQ1E4",
+      "Transinco 1-5Auto Higer B60KL",
+      "Transinco 1-5Auto Higer B80KL",
+      "Foton AUV BJ6931C6MCB (B60) CNG",
+      "Golden Dragon XML6845J13C, XML6925J15C",
+      "Daewoo BS090D8"
+    ],
+    "page": 7,
+    "number": "94",
+    "archive": [
+      "(Buýt nhanh) Bến xe Chợ Lớn - Củ Chi (1)",
+      "Bến xe Chợ Lớn - Bến xe Củ Chi (2)"
+    ],
+    "name": "Bến xe Chợ Lớn – Bến xe Củ Chi",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Bến xe Củ Chi."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Samco BG7, BG7w",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco City H.68 CNG BF4, BF4-1",
+      "Hyundai New Super Aero City FaceLift CNG (TC)"
+    ],
+    "page": 7,
+    "number": "95",
+    "archive": [
+      "Tân Bình - Vĩnh Lộc - Công viên Phần mềm Quang Trung (1)",
+      "KDC KCN Tân Bình - BX Miền Đông (2)",
+      "BX Miền Đông - KCN Tân Bình (3)"
+    ],
+    "name": "Bến xe Miền Đông – KCN Tân Bình",
+    "voice": "Tuyến xe từ Bến xe Miền Đông, đi khu công nghiệp Tân Bình."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Samco BG7, BG7w",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Transinco 1-5Auto AC B80C",
+      "Transinco 1-5Auto AT B55A/B55C"
+    ],
+    "page": 7,
+    "number": "96",
+    "archive": [
+      "Bến Thành - Chợ Lớn - Chợ đầu mối Bình Điền (1)",
+      "Chợ Bến Thành - Chợ Đầu mối Bình Điền (2)"
+    ],
+    "name": "Chợ Bến Thành – Chợ Đầu mối Bình Điền",
+    "voice": "Tuyến xe từ Chợ Bến Thành, đi Chợ Đầu mối Bình Điền."
+  },
+  {
+    "cars": [
+      "Samco BB4 (Samco Daewoo B80)"
+    ],
+    "page": 7,
+    "number": "97",
+    "archive": [
+      "Gò Vấp (Bãi hậu cần số 1) - Khu du lịch Suối Tiên"
+    ],
+    "name": "Gò Vấp (Bãi hậu cần số 1) – Khu du lịch Suối Tiên",
+    "voice": "Tuyến xe từ Gò Vấp (Bãi hậu cần số 1), đi Khu du lịch Suối Tiên."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "NGT County Limousine BUS40LB-D",
+      "Samco Izuzu (2008 - 2009)"
+    ],
+    "page": 7,
+    "number": "98",
+    "archive": [
+      "Đình Trường Thọ - Chợ Xuân Hiệp (1)",
+      "BX Miền Tây - Lê Hồng Phong (2)"
+    ],
+    "name": "Bến xe Miền Tây – Lê Hồng Phong",
+    "voice": "Tuyến xe từ Bến xe Miền Tây, đi Lê Hồng Phong."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco BG7",
+      "Samco BGP2",
+      "Transinco Bahai (3-2Auto) AH B40-2D 7.5",
+      "NGT County Limousine BUS40LB-D (TC)",
+      "Golden Dragon B55 XML6845J15C",
+      "KimLong B60EV KLMH865ECT"
+    ],
+    "page": 7,
+    "number": "99",
+    "archive": [
+      "Tuyến vòng Bến xe Miền Đông (1)",
+      "Cầu Hang Trong - Chung cư Phạm Viết Chánh (2)",
+      "Bến xe Ngã Tư Ga - Khu chế xuất Tân Thuận (3)",
+      "Metro An Phú - Chợ Tân Phú (4)",
+      "Đại học Quốc Gia - Chợ Bình Khánh (5)",
+      "Đại học Quốc gia - Chợ Thạnh Mỹ Lợi (6)",
+      "Đại học Quốc gia - Thạnh Mỹ Lợi (7)"
+    ],
+    "name": "Đại học Quốc gia – Thạnh Mỹ Lợi",
+    "voice": "Tuyến xe từ Đại học Quốc gia, đi Thạnh Mỹ Lợi."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Samco City I.40 BGP7",
+      "KimLong B55D KLMH835CT Euro 5"
+    ],
+    "page": 7,
+    "number": "100",
+    "archive": [
+      "Bến xe Củ Chi - Cầu Tân Thái"
+    ],
+    "name": "Bến xe Củ Chi – Cầu Tân Thái",
+    "voice": "Tuyến xe từ Bến xe Củ Chi, đi Cầu Tân Thái."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 7,
+    "number": "101",
+    "archive": [
+      "Bến xe Chợ Lớn - Bến Phú Định (1)",
+      "Bến xe Chợ Lớn - Chợ Tân Nhựt (2)"
+    ],
+    "name": "Bến xe Chợ Lớn – Chợ Tân Nhựt",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Chợ Tân Nhựt."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Tracomeco HCM B80",
+      "Samco City I.47 BGQ6",
+      "Samco City I.51",
+      "Golden Dragon B55 XML6845J15C",
+      "Kim Long B60-EV KLMH865ECT"
+    ],
+    "page": 7,
+    "number": "102",
+    "archive": [
+      "Bến Thành - Nguyễn Văn Linh - BX Miền Tây"
+    ],
+    "name": "Bến Thành – Nguyễn Văn Linh – Bến xe Miền Tây",
+    "voice": "Tuyến xe từ Bến Thành, đi Nguyễn Văn Linh, đi Bến xe Miền Tây."
+  },
+  {
+    "cars": [
+      "Samco BG7, BG7w",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco City I.30 BGP8",
+      "Samco City I.40 BGP7",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 7,
+    "number": "103",
+    "archive": [
+      "BX Chợ Lớn - (Âu Cơ) - BX Ngã 4 Ga (1)",
+      "BX Chợ Lớn - (Tân Sơn Nhất) - BX Ngã 4 Ga (2)"
+    ],
+    "name": "Bến xe Chợ Lớn – (Tân Sơn Nhất) – Bến xe Ngã 4 Ga",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi (Tân Sơn Nhất), đi Bến xe Ngã 4 Ga."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Tracomeco HCM B80",
+      "Hyundai Super Aero City (540 SL)",
+      "Hyundai Super Aero City CNG - 2004",
+      "Hyundai New Super Aero City (NSAC) CNG",
+      "Hyundai New Super Aero City Facelift CNG",
+      "Hyundai New Super Aero City Low Entry Facelift CNG",
+      "Hyundai New Super Aero City Low Entry CNG",
+      "Samco City H.68 CNG BF4",
+      "Samco City H.75 CNG BF2",
+      "Tracomeco B70 CNG",
+      "Daewoo BS106 Royal City 2007 CNG",
+      "KimLong B60EV KLMH852ECT"
+    ],
+    "page": 7,
+    "number": "104",
+    "archive": [
+      "BX An Sương - KCX Linh Trung (1)",
+      "BX. An Sương - ĐH Nông Lâm (2)",
+      "Bến xe An Sương - Bến xe buýt Văn Thánh (3)"
+    ],
+    "name": "Bến xe An Sương – Bến xe buýt Văn Thánh",
+    "voice": "Tuyến xe từ Bến xe An Sương, đi Bến xe buýt Văn Thánh."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)"
+    ],
+    "page": 7,
+    "number": "105",
+    "archive": [
+      "Bến xe Chợ Lớn - Chợ đầu mối Bình Điền"
+    ],
+    "name": "Bến xe Chợ Lớn – Chợ đầu mối Bình Điền",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Chợ đầu mối Bình Điền."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)"
+    ],
+    "page": 7,
+    "number": "106",
+    "archive": [
+      "Chợ Hưng Long - Chợ Đầu mối Bình Điền"
+    ],
+    "name": "Chợ Hưng Long – Chợ Đầu mối Bình Điền",
+    "voice": "Tuyến xe từ Chợ Hưng Long, đi Chợ Đầu mối Bình Điền."
+  },
+  {
+    "cars": [
+      "Transinco Bahai HC B40A-1",
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Samco City J.40",
+      "Tracomeco Starbus B55H4",
+      "KimLong B55D KLMH835CT Euro 5"
+    ],
+    "page": 7,
+    "number": "107",
+    "archive": [
+      "BX. Củ Chi - Bố Heo - (Lộc Hưng)"
+    ],
+    "name": "Bến xe Củ Chi – Bố Heo – (Lộc Hưng)",
+    "voice": "Tuyến xe từ Bến xe Củ Chi, đi Bố Heo, đi (Lộc Hưng)."
+  },
+  {
+    "cars": [
+      "Samco BG7"
+    ],
+    "page": 7,
+    "number": "108",
+    "archive": [
+      "Củ Chi - (Cộng Hòa - Chợ Bà Chiểu) - Đại học Quốc Gia (1)"
+    ],
+    "name": "Củ Chi – (Cộng Hòa – Chợ Bà Chiểu) – Đại học Quốc Gia",
+    "voice": "Tuyến xe từ Củ Chi, đi (Cộng Hòa, đi Chợ Bà Chiểu), đi Đại học Quốc Gia."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Daewoo BC312MB",
+      "GAZelle Next Citiline A64R42 B24, A65R32 B24",
+      "KimLong B30EV KLMH654ECT"
+    ],
+    "page": 7,
+    "number": "109",
+    "archive": [
+      "KTX Khu A - KTX Khu B ĐHQG-HCM (1)",
+      "Công viên 23/9 - Sân bay Tân Sơn Nhất (2)",
+      "Bến xe buýt Sài Gòn - Sân bay Tân Sơn Nhất (Nhà ga T2)(3)",
+      "Bến xe buýt Sài Gòn - Sân bay Tân Sơn Nhất (Nhà ga T3)(4)"
+    ],
+    "name": "Bến xe buýt Sài Gòn – Sân bay Tân Sơn Nhất (Nhà ga T3)",
+    "voice": "Tuyến xe từ Bến xe buýt Sài Gòn, đi Sân bay Tân Sơn Nhất (Nhà ga T3)."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0 (1) (2) - TC",
+      "Samco City I.40 BGP7",
+      "KimLong B40EV KLMH810ECT"
+    ],
+    "page": 7,
+    "number": "110",
+    "archive": [
+      "Ngã ba Bờ Đăng - Hiệp Phước (1)",
+      "Phú Xuân - Hiệp Phước (2)",
+      "KCN Hiệp Phước - Phước Lộc (3)",
+      "Hiệp Phước - Phước Lộc (4)"
+    ],
+    "name": "Hiệp Phước – Phước Lộc",
+    "voice": "Tuyến xe từ Hiệp Phước, đi Phước Lộc."
+  },
+  {
+    "cars": [
+      "Samco BG7, BG7w",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C"
+    ],
+    "page": 7,
+    "number": "111",
+    "archive": [
+      "BX Quận 8 - BX An Sương",
+      "(đã ngừng hoạt động từ 2014)"
+    ],
+    "name": "Bến xe Quận 8 – Bến xe An Sương",
+    "tag": "đã ngừng theo bảng",
+    "voice": "Tuyến xe từ Bến xe Quận 8, đi Bến xe An Sương. đã ngừng theo bảng"
+  },
+  {
+    "cars": [],
+    "page": 7,
+    "number": "112",
+    "archive": [
+      "Phú Xuân - Cầu Chữ Y"
+    ],
+    "name": "Phú Xuân – Cầu Chữ Y",
+    "voice": "Tuyến xe từ Phú Xuân, đi Cầu Chữ Y."
+  },
+  {
+    "cars": [],
+    "page": 7,
+    "number": "113",
+    "archive": [
+      "Cần Thạnh - Long Hòa"
+    ],
+    "name": "Cần Thạnh – Long Hòa",
+    "voice": "Tuyến xe từ Cần Thạnh, đi Long Hòa."
+  },
+  {
+    "cars": [],
+    "page": 7,
+    "number": "114",
+    "archive": [
+      "Bình Khánh - Dần Xây"
+    ],
+    "name": "Bình Khánh – Dần Xây",
+    "voice": "Tuyến xe từ Bình Khánh, đi Dần Xây."
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "115",
+    "archive": [
+      "Cần Thạnh - Dần Xây"
+    ],
+    "name": "Cần Thạnh – Dần Xây",
+    "voice": "Tuyến xe từ Cần Thạnh, đi Dần Xây."
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "116",
+    "archive": [
+      "Thủ Đức - Chợ Nhỏ"
+    ],
+    "name": "Thủ Đức – Chợ Nhỏ",
+    "voice": "Tuyến xe từ Thủ Đức, đi Chợ Nhỏ."
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "117",
+    "archive": [
+      "Thủ Đức - Gò Công"
+    ],
+    "name": "Thủ Đức – Gò Công",
+    "voice": "Tuyến xe từ Thủ Đức, đi Gò Công."
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "118",
+    "archive": [
+      "Thủ Đức - Bình Triệu - Bà Chiểu"
+    ],
+    "name": "Thủ Đức – Bình Triệu – Bà Chiểu",
+    "voice": "Tuyến xe từ Thủ Đức, đi Bình Triệu, đi Bà Chiểu."
+  },
+  {
+    "cars": [
+      "Daewoo BS090D8"
+    ],
+    "page": 8,
+    "number": "119",
+    "archive": [
+      "Sân bay Tân Sơn Nhất - BX Miền Tây"
+    ],
+    "name": "Sân bay Tân Sơn Nhất – Bến xe Miền Tây",
+    "voice": "Tuyến xe từ Sân bay Tân Sơn Nhất, đi Bến xe Miền Tây."
+  },
+  {
+    "cars": [
+      "Samco Felix SI.29",
+      "Samco Allergio LI 29"
+    ],
+    "page": 8,
+    "number": "120",
+    "archive": [
+      "Tuyến xe buýt Vòng khu vực trung tâm"
+    ],
+    "name": "Tuyến xe buýt Vòng khu vực trung tâm",
+    "voice": "Tuyến xe từ Tuyến xe buýt Vòng khu vực trung tâm."
+  },
+  {
+    "cars": [
+      "NGT County Limousine BUS40LB-D"
+    ],
+    "page": 8,
+    "number": "121",
+    "archive": [
+      "Bến xe Miền Đông cũ - Lê Hồng Phong"
+    ],
+    "name": "Bến xe Miền Đông cũ – Lê Hồng Phong",
+    "voice": "Tuyến xe từ Bến xe Miền Đông cũ, đi Lê Hồng Phong."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Samco BG7, BG7w",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C (TC)",
+      "Transinco 1-5Auto Higer B60KL",
+      "Foton AUV BJ6931C6MCB (B60) CNG"
+    ],
+    "page": 8,
+    "number": "122",
+    "archive": [
+      "Chợ đầu mối Tân Xuân - Tân Quy (1)",
+      "Bến xe An Sương - Phú Hòa Đông (2)",
+      "Bến xe An Sương - An Nhơn Tây (3)",
+      "Bến xe An Sương - Tân Quy (4)"
+    ],
+    "name": "Bến xe An Sương – Tân Quy",
+    "voice": "Tuyến xe từ Bến xe An Sương, đi Tân Quy."
+  },
+  {
+    "cars": [
+      "NGT County Limousine BUS40LB-D",
+      "Tracomeco HM K29"
+    ],
+    "page": 8,
+    "number": "123",
+    "archive": [
+      "Phú Mỹ Hưng - Sân bay Tân Sơn Nhất (1) (tuyến xe buýt đêm, 2009)",
+      "Phú Mỹ Hưng (Khu H) - Quận 1 (2)"
+    ],
+    "name": "Phú Mỹ Hưng (Khu H) – Quận 1",
+    "voice": "Tuyến xe từ Phú Mỹ Hưng (Khu H), đi Quận 1."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Tracomeco HM K29"
+    ],
+    "page": 8,
+    "number": "124",
+    "archive": [
+      "Văn Thánh - Gò Vấp (Bãi Hậu Cần số 1) (1)",
+      "Phú Mỹ Hưng (Khu S) - Quận 1 (2)"
+    ],
+    "name": "Phú Mỹ Hưng (Khu S) – Quận 1",
+    "voice": "Tuyến xe từ Phú Mỹ Hưng (Khu S), đi Quận 1."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "NGT County Limousine BUS40LB-D",
+      "Asia - Kia Combi 2002, Mudan Coaster",
+      "Huyndai Chorus"
+    ],
+    "page": 8,
+    "number": "125",
+    "archive": [
+      "Lý Nhơn - An Nghĩa"
+    ],
+    "name": "Lý Nhơn – An Nghĩa",
+    "voice": "Tuyến xe từ Lý Nhơn, đi An Nghĩa."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Tracomeco Citybus80 B40H",
+      "Samco City I.47 BGQ5-1",
+      "Samco City I.40 BGP7",
+      "Samco City J.40",
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 8,
+    "number": "126",
+    "archive": [
+      "BX. Củ Chi - Bình Mỹ",
+      "61-7:",
+      "Chợ Củ Chi – Thủ Dầu Một (1)",
+      "BX Củ Chi - Bình Mỹ - Thủ Dầu Một (2)"
+    ],
+    "name": "Bến xe Củ Chi – Bình Mỹ – Thủ Dầu Một",
+    "voice": "Tuyến xe từ Bến xe Củ Chi, đi Bình Mỹ, đi Thủ Dầu Một."
+  },
+  {
+    "cars": [
+      "Samco City I.40 BGP7",
+      "Vinfast EB6 GPUS01"
+    ],
+    "page": 8,
+    "number": "127",
+    "archive": [
+      "An Thới Đông - Ngã ba Bà Xán"
+    ],
+    "name": "An Thới Đông – Ngã ba Bà Xán",
+    "voice": "Tuyến xe từ An Thới Đông, đi Ngã ba Bà Xán."
+  },
+  {
+    "cars": [
+      "Samco City I.40 BGP7",
+      "Kim Long B30D KLMH599CT"
+    ],
+    "page": 8,
+    "number": "128",
+    "archive": [
+      "Tân Điền - An Nghĩa"
+    ],
+    "name": "Tân Điền – An Nghĩa",
+    "voice": "Tuyến xe từ Tân Điền, đi An Nghĩa."
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "129",
+    "archive": [
+      "Hòa Đông - Hóc Môn"
+    ],
+    "name": "Hòa Đông – Hóc Môn",
+    "voice": "Tuyến xe từ Hòa Đông, đi Hóc Môn."
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "130",
+    "archive": [
+      "Củ Chi - Bến Súc"
+    ],
+    "name": "Củ Chi – Bến Súc",
+    "voice": "Tuyến xe từ Củ Chi, đi Bến Súc."
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "131",
+    "archive": [
+      "Củ Chi - An Nhơn Tây"
+    ],
+    "name": "Củ Chi – An Nhơn Tây",
+    "tag": "mã ba chữ số",
+    "voice": "Tuyến xe từ Củ Chi, đi An Nhơn Tây. mã ba chữ số"
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "132",
+    "archive": [
+      "Phú Hòa Đông - Bình Mỹ"
+    ],
+    "name": "Phú Hòa Đông – Bình Mỹ",
+    "voice": "Tuyến xe từ Phú Hòa Đông, đi Bình Mỹ."
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "133",
+    "archive": [
+      "Củ Chi - Bàu Đưng"
+    ],
+    "name": "Củ Chi – Bàu Đưng",
+    "voice": "Tuyến xe từ Củ Chi, đi Bàu Đưng."
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "134",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "135",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "136",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "137",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 8,
+    "number": "138",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco BG7, BG7w",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Kim Long B30EV KLMH659ECT",
+      "KimLong B40EV KLMH810ECT"
+    ],
+    "page": 8,
+    "number": "139",
+    "archive": [
+      "Lê Hồng Phong - Bến xe Miền Tây (1)",
+      "Hồ Kỳ Hòa - Bến xe Miền Tây (2)",
+      "KCX Tân Thuận - Bến xe Miền Tây (3)",
+      "Bến xe Miền Tây - Phú Xuân (4)",
+      "Bến xe Miền Tây - Khu TDC Phú Mỹ (5)"
+    ],
+    "name": "Bến xe Miền Tây – Khu TDC Phú Mỹ",
+    "voice": "Tuyến xe từ Bến xe Miền Tây, đi Khu TDC Phú Mỹ."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa su)",
+      "Transinco 1-5Auto HC B40A-1",
+      "NGT County Limousine BUS40LB-D",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "Samco City I.40 BGP7",
+      "Samco City I.47 BGQ5-1, BGQ6 (TC từ SaigonBus sang)",
+      "Vinfast EB6 GPUS01"
+    ],
+    "page": 8,
+    "number": "140",
+    "archive": [
+      "KCX Tân Thuận - Phạm Thế Hiển - Phú Định (1)",
+      "Bến Thành - Phạm Thế Hiển - Bến Phú Định (2)",
+      "Bến Thành - Phạm Thế Hiển - Ba Tơ (Chung cư Him Lam) (3)",
+      "Công viên 23/9 - Phạm Thế Hiển - Ba Tơ (4)",
+      "Bến xe buýt Sài Gòn - Phạm Thế Hiển - KDC Phú Lợi (5) - Trường Đại học Văn Hiến (6)"
+    ],
+    "name": "Bến xe buýt Sài Gòn – Phạm Thế Hiển – KDC Phú Lợi – Trường Đại học Văn Hiến",
+    "voice": "Tuyến xe từ Bến xe buýt Sài Gòn, đi Phạm Thế Hiển, đi khu dân cư Phú Lợi, đi Trường Đại học Văn Hiến."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa su)",
+      "Samco BG7",
+      "Golden Dragon B55 XML6845J15C",
+      "KimLong B60EV KLMH865ECT"
+    ],
+    "page": 8,
+    "number": "141",
+    "archive": [
+      "Đại học Giao thông Vận tải - Khu chế xuất Linh Trung II (1)",
+      "Chợ Long Trường - (Đại học Giao thông Vận tải) - Khu chế xuất Linh Trung II (2) (3)",
+      "Khu du lịch BCR - Long Trường - KCX Linh Trung II (4)"
+    ],
+    "name": "Khu du lịch BCR – Long Trường – KCX Linh Trung II",
+    "voice": "Tuyến xe từ Khu du lịch BCR, đi Long Trường, đi khu chế xuất Linh Trung II."
+  },
+  {
+    "cars": [
+      "Ford Transit Minibus 2003 - 2004, Mercedes-Benz Sprinter 2003, Iveco",
+      "Transinco 1-5Auto HC B40A-1",
+      "Phuong Trinh 12A (Đa-su)"
+    ],
+    "page": 8,
+    "number": "142",
+    "archive": [
+      "Bến Thành - Nguyễn Khoái - CV Tôn Thất Thuyết (1)",
+      "Chợ Bến Thành - Công viên Tôn Thất Thuyết (2)"
+    ],
+    "name": "Chợ Bến Thành – Công viên Tôn Thất Thuyết",
+    "voice": "Tuyến xe từ Chợ Bến Thành, đi Công viên Tôn Thất Thuyết."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)"
+    ],
+    "page": 8,
+    "number": "143",
+    "archive": [
+      "Bến xe Chợ Lớn - Vòng xoay Phú Lâm - Cư xá Nhiêu Lộc (1)",
+      "Bến xe Chợ Lớn - Cư xá Nhiêu Lộc (2)",
+      "Bến xe Chợ Lớn - Cư xá Nhiêu Lộc - Chợ Bình Hưng Hòa (3)",
+      "Bến xe Chợ Lớn - Bình Hưng Hòa (4)"
+    ],
+    "name": "Bến xe Chợ Lớn – Bình Hưng Hòa",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Bình Hưng Hòa."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Daihasu - Đa-su)",
+      "Samco BG7",
+      "Samco City I.47 BGQ5"
+    ],
+    "page": 8,
+    "number": "144",
+    "archive": [
+      "Đầm Sen - Chợ Bình Phú (1)",
+      "Đầm Sen - Chợ Bình Tây - Chợ Bình Phú - Bến xe Miền Tây (2)",
+      "Bến xe Miền Tây - Cư xá Nhiêu Lộc (3)",
+      "Bến xe Miền Tây - Chợ Lớn - Công viên Đầm Sen - Cư xá Nhiêu Lộc (4)"
+    ],
+    "name": "Bến xe Miền Tây – Chợ Lớn – Công viên Đầm Sen – Cư xá Nhiêu Lộc",
+    "voice": "Tuyến xe từ Bến xe Miền Tây, đi Chợ Lớn, đi Công viên Đầm Sen, đi Cư xá Nhiêu Lộc."
+  },
+  {
+    "cars": [
+      "Samco BB4 (Samco Daewoo B80)",
+      "Tracomeco HCM B80",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco City H.68 CNG BF4, BF4-1 (TC)",
+      "Transinco 1-5Auto Higer B80KL",
+      "KimLong B60EV KLMH852ECT",
+      "Kim Long B60-EV KLMH865ECT (2 TC)"
+    ],
+    "page": 8,
+    "number": "145",
+    "archive": [
+      "Đầm Sen - Ngã ba Bà Quẹo - CVPM Quang Trung - Chợ Hiệp Thành (1)",
+      "Đầm Sen - CVPM Quang Trung - Chợ Hiệp Thành (2)",
+      "Bến xe Chợ Lớn - Chợ Hiệp Thành (3)"
+    ],
+    "name": "Bến xe Chợ Lớn – Chợ Hiệp Thành",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Chợ Hiệp Thành."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Daihasu - Đa-su)",
+      "Samco City I.47 BGQ5-1 (1) (TC)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0",
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 8,
+    "number": "146",
+    "archive": [
+      "Cầu Hang Trong (Bãi hậu cần số 1) - Chợ Gò Vấp - Chợ Hiệp Thành (1)",
+      "Bến xe Miền Đông - Chợ Gò Vấp - Chợ Hiệp Thành (2)",
+      "Bến xe Miền Đông - Chợ Hiệp Thành (3)"
+    ],
+    "name": "Bến xe Miền Đông – Chợ Hiệp Thành",
+    "voice": "Tuyến xe từ Bến xe Miền Đông, đi Chợ Hiệp Thành."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Daihasu - Đa-su)"
+    ],
+    "page": 8,
+    "number": "147",
+    "archive": [
+      "Bến xe Chợ Lớn - Cư xá Bắc Hải - Sân bay Tân Sơn Nhất (1)",
+      "Bến xe Chợ Lớn - Tân Sơn Nhất (2)"
+    ],
+    "name": "Bến xe Chợ Lớn – Tân Sơn Nhất",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Tân Sơn Nhất."
+  },
+  {
+    "cars": [
+      "Ford Transit Minibus 2003 - 2004, Mercedes-Benz Sprinter 2003, Iveco",
+      "Mercedes-Benz B80 CityStar Euro 2 Connector",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Samco BG7, BG7w",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City I.51 CNG BGC2",
+      "Samco City H.68 CNG BF4, BF4-1, BFC-1",
+      "Hyundai New Super Aero City FaceLift CNG (TC)",
+      "Vinfast EB6 GPUS01"
+    ],
+    "page": 8,
+    "number": "148",
+    "archive": [
+      "Đầm Sen - Lăng Cha Cả - Cầu Hang Trong (1)",
+      "BX Miền Tây - Đầm Sen - Gò Vấp (Bãi hậu cần số 1) (2)",
+      "Bến xe Miền Tây - Gò Vấp (3)"
+    ],
+    "name": "Bến xe Miền Tây – Gò Vấp",
+    "voice": "Tuyến xe từ Bến xe Miền Tây, đi Gò Vấp."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Daihasu - Đa-su)",
+      "Transinco Bahai (3-2Auto) HC B40-2D 7.0"
+    ],
+    "page": 9,
+    "number": "149",
+    "archive": [
+      "Bến Thành - Bảy Hiền - Cư xá Nhiêu Lộc (1)",
+      "Bến Thành - Cư xá Nhiêu Lộc (2)",
+      "Công viên 23/9 - Cư xá Nhiêu Lộc (3)",
+      "Công viên 23/9 - (Ga Hòa Hưng) - Khu dân cư Bình Hưng Hòa B (4)",
+      "Bến xe buýt Sài Gòn - Tân Phú - Bến xe An Sương (5)"
+    ],
+    "name": "Bến xe buýt Sài Gòn – Tân Phú – Bến xe An Sương",
+    "voice": "Tuyến xe từ Bến xe buýt Sài Gòn, đi Tân Phú, đi Bến xe An Sương."
+  },
+  {
+    "cars": [
+      "Transinco 1-5Auto AC B80A (xe buýt cửa sổ bo góc)",
+      "Transinco 3-2Auto (Bahai) CA B80",
+      "Transinco 1-5Auto AC B80C",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Tracomeco HCM B80",
+      "Huyndai Super Aero City (540SL)/CNG",
+      "Samco City H.68 CNG BF4, BF4-1",
+      "Vinfast GB8 2TPK02"
+    ],
+    "page": 9,
+    "number": "150",
+    "archive": [
+      "*BX Chợ Lớn - Hàng Xanh - KDL Suối Tiên - Ngã 3 Tân Vạn (1)",
+      "*BX Chợ Lớn - KDL Suối Tiên - Ngã ba Tân Vạn (2)",
+      "*BX Chợ Lớn - Ngã ba Tân Vạn (3)",
+      "*BX Chợ Lớn - BX Miền Đông mói (4)"
+    ],
+    "name": "Bến xe Chợ Lớn – Bến xe Miền Đông mới",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Bến xe Miền Đông mới."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)",
+      "Samco BG7",
+      "Daewoo BS106 Royal City CNG",
+      "Samco BB4 (Samco Daewoo B80)",
+      "Samco City I.47 BGQ5",
+      "Hyundai New Super Aero City F/L CNG",
+      "Golden Dragon B55 XML6845J15C",
+      "Kim Long B60-EV KLMH865ECT"
+    ],
+    "page": 9,
+    "number": "151",
+    "archive": [
+      "Bến xe Miền Tây - Quốc lộ 1A - Bến xe An Sương (1)",
+      "Bến xe Miền Tây - Bến xe An Sương (2)"
+    ],
+    "name": "Bến xe Miền Tây – Bến xe An Sương",
+    "voice": "Tuyến xe từ Bến xe Miền Tây, đi Bến xe An Sương."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B55 CityStar Euro 2 Connector",
+      "Samco BG7, BG7w",
+      "Transinco 1-5Auto AT B55A/B55C",
+      "Transinco 1-5Auto AC B80A/B80C",
+      "Transinco 1-5Auto HC B40A-1",
+      "Hyundai New Super Aero City FaceLift CNG (TC)",
+      "Samco City Hi Class I.50",
+      "Tracomeco Citybus80 B40H",
+      "Samco City I.30 BGP8",
+      "Samco City I.47 BGQ5-1, BGQ6",
+      "Kim Long B30EV KLMH659ECT"
+    ],
+    "page": 9,
+    "number": "152",
+    "archive": [
+      "Bến Thành - Sân bay Tân Sơn Nhất (1)",
+      "KDC Trung Sơn - Bến Thành - Sân bay Tân Sơn Nhất (2)"
+    ],
+    "name": "KDC Trung Sơn – Bến Thành – Sân bay Tân Sơn Nhất",
+    "voice": "Tuyến xe từ khu dân cư Trung Sơn, đi Bến Thành, đi Sân bay Tân Sơn Nhất."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "153",
+    "archive": [
+      "Bến tàu thủy Bình An - Masteri An Phú - Liên Phường"
+    ],
+    "name": "Bến tàu thủy Bình An – Masteri An Phú – Liên Phường",
+    "voice": "Tuyến xe từ Bến tàu thủy Bình An, đi Masteri An Phú, đi Liên Phường."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "154",
+    "archive": [
+      "Khu dân cư Thạnh Mỹ Lợi - Masteri An Phú (1)",
+      "Trường Đại học Quản lý và Công Nghệ - Masteri An Phú (2)"
+    ],
+    "name": "Trường Đại học Quản lý và Công Nghệ – Masteri An Phú",
+    "voice": "Tuyến xe từ Trường Đại học Quản lý và Công Nghệ, đi Masteri An Phú."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "155",
+    "archive": [
+      "Ga Bến Thành - Nhà hát Thành phố (1)",
+      "Ga Bến Thành - Nhà hát Thành phố (2)"
+    ],
+    "name": "Ga Bến Thành – Nhà hát Thành phố",
+    "voice": "Tuyến xe từ Ga Bến Thành, đi Nhà hát Thành phố."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "156",
+    "archive": [
+      "Ga Bến Thành - Ga Hòa Hưng"
+    ],
+    "name": "Ga Bến Thành – Ga Hòa Hưng",
+    "voice": "Tuyến xe từ Ga Bến Thành, đi Ga Hòa Hưng."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "157",
+    "archive": [
+      "Bến xe buýt Văn Thánh - Chung cư Đức Khải (1)",
+      "Bến xe buýt Văn Thánh - Khu dân cư Thạnh Mỹ Lợi (2)"
+    ],
+    "name": "Bến xe buýt Văn Thánh – Khu dân cư Thạnh Mỹ Lợi",
+    "voice": "Tuyến xe từ Bến xe buýt Văn Thánh, đi Khu dân cư Thạnh Mỹ Lợi."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "158",
+    "archive": [
+      "Bến xe buýt Văn Thánh - Cư xá Thanh Đa"
+    ],
+    "name": "Bến xe buýt Văn Thánh – Cư xá Thanh Đa",
+    "voice": "Tuyến xe từ Bến xe buýt Văn Thánh, đi Cư xá Thanh Đa."
+  },
+  {
+    "cars": [
+      "Daewoo BS090D8",
+      "Daewoo GDW6901HG",
+      "Daewoo Lestar",
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "159",
+    "archive": [
+      "Bx An Sương - (Cộng Hòa - Sân Bay Tân Sơn Nhất) - Bx Miền Đông",
+      "Ga Văn Thánh - Chung cư Ngô Tất Tố (1)",
+      "Chung cư Ngô Tất Tố - Ngã tư Hàng Xanh (2)"
+    ],
+    "name": "Chung cư Ngô Tất Tố – Ngã tư Hàng Xanh",
+    "voice": "Tuyến xe từ Chung cư Ngô Tất Tố, đi Ngã tư Hàng Xanh."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "160",
+    "archive": [
+      "Ga Văn Thánh - Vinhomes Central Park"
+    ],
+    "name": "Ga Văn Thánh – Vinhomes Central Park",
+    "voice": "Tuyến xe từ Ga Văn Thánh, đi Vinhomes Central Park."
+  },
+  {
+    "cars": [
+      "KimLong B60EV KLMH852ECT"
+    ],
+    "page": 9,
+    "number": "161",
+    "archive": [
+      "Bến xe buýt Văn Thánh – Bến xe Ngã tư Ga"
+    ],
+    "name": "Bến xe buýt Văn Thánh – Bến xe Ngã tư Ga",
+    "voice": "Tuyến xe từ Bến xe buýt Văn Thánh, đi Bến xe Ngã tư Ga."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "162",
+    "archive": [
+      "Ga Bình Thái - Chung cư Man Thiện (1)",
+      "Chung cư Man Thiện - Trường THCS Hoa Lư (2)"
+    ],
+    "name": "Chung cư Man Thiện – Trường THCS Hoa Lư",
+    "voice": "Tuyến xe từ Chung cư Man Thiện, đi Trường trung học cơ sở Hoa Lư."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "163",
+    "archive": [
+      "Cao đẳng Công Thương - Trường THCS Phước Bình"
+    ],
+    "name": "Cao đẳng Công Thương – Trường THCS Phước Bình",
+    "voice": "Tuyến xe từ Cao đẳng Công Thương, đi Trường trung học cơ sở Phước Bình."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "164",
+    "archive": [
+      "Đại học Nông Lâm – Chung cư Topaz"
+    ],
+    "name": "Đại học Nông Lâm – Chung cư Topaz",
+    "voice": "Tuyến xe từ Đại học Nông Lâm, đi Chung cư Topaz."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "165",
+    "archive": [
+      "Đại học Nông Lâm - Khu Công nghệ cao (lộ trình cũ)",
+      "Đại học Nông Lâm - Khu Công nghệ cao (2)"
+    ],
+    "name": "Đại học Nông Lâm – Khu Công nghệ cao",
+    "voice": "Tuyến xe từ Đại học Nông Lâm, đi Khu Công nghệ cao."
+  },
+  {
+    "cars": [
+      "KimLong B60EV KLMH852ECT"
+    ],
+    "page": 9,
+    "number": "166",
+    "archive": [
+      "Đại học Quốc Gia (Ga Đại học Quốc gia) - (Trường Đại học Kinh tế - Luật) - Suối Tiên"
+    ],
+    "name": "Đại học Quốc Gia (Ga Đại học Quốc gia) – (Trường Đại học Kinh tế – Luật) – Suối Tiên",
+    "voice": "Tuyến xe từ Đại học Quốc Gia (Ga Đại học Quốc gia), đi (Trường Đại học Kinh tế, đi Luật), đi Suối Tiên."
+  },
+  {
+    "cars": [
+      "KimLong B60EV KLMH852ECT"
+    ],
+    "page": 9,
+    "number": "167",
+    "archive": [
+      "Trường Đại học Nông Lâm - Khu chế xuất Linh Trung 1 (1)",
+      "(Trường Đại học HUTECH) - Trường Đại học Nông Lâm - Khu chế xuất Linh Trung 1 (2)"
+    ],
+    "name": "(Trường Đại học HUTECH) – Trường Đại học Nông Lâm – Khu chế xuất Linh Trung 1",
+    "voice": "Tuyến xe từ (Trường Đại học HUTECH), đi Trường Đại học Nông Lâm, đi Khu chế xuất Linh Trung 1."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "168",
+    "archive": [
+      "Đại học Sư phạm Kỹ thuật - Ngã tư Bình Thái (1) (22/12/2024 - 30/11/2025)",
+      "Đại học Ngân Hàng - Ga Thủ Đức (2) (01/12/2025 - Hiện nay)"
+    ],
+    "name": "Đại học Ngân Hàng – Ga Thủ Đức",
+    "voice": "Tuyến xe từ Đại học Ngân Hàng, đi Ga Thủ Đức."
+  },
+  {
+    "cars": [
+      "Kim Long B30EV KLMH654CT"
+    ],
+    "page": 9,
+    "number": "169",
+    "archive": [
+      "Vincom Thủ Đức - Ngã tư Tây Hòa"
+    ],
+    "name": "Vincom Thủ Đức – Ngã tư Tây Hòa",
+    "voice": "Tuyến xe từ Vincom Thủ Đức, đi Ngã tư Tây Hòa."
+  },
+  {
+    "cars": [
+      "Kim Long B30-EV KLMH659ECT"
+    ],
+    "page": 9,
+    "number": "170",
+    "archive": [
+      "Bến Xe Buýt Khu A ĐHQG - Bến Xe Buýt Khu B ĐHQG"
+    ],
+    "name": "Bến Xe Buýt Khu A ĐHQG – Bến Xe Buýt Khu B ĐHQG",
+    "voice": "Tuyến xe từ Bến Xe Buýt Khu A đại học quốc gia, đi Bến Xe Buýt Khu B đại học quốc gia."
+  },
+  {
+    "cars": [
+      "Kim Long X9 (T11-2025)",
+      "Kim Long B40-EV KLMH810ECT",
+      "Kim Long B60-EV KLMH865ECT (T7-2026)"
+    ],
+    "page": 9,
+    "number": "171",
+    "archive": [
+      "Bến Xe Phú Chánh - Trung Tâm Hành Chính Bình Dương - Bến Thành"
+    ],
+    "name": "Bến Xe Phú Chánh – Trung Tâm Hành Chính Bình Dương – Bến Thành",
+    "voice": "Tuyến xe từ Bến Xe Phú Chánh, đi Trung Tâm Hành Chính Bình Dương, đi Bến Thành."
+  },
+  {
+    "cars": [
+      "Kim Long X9 (T11-2025)",
+      "Kim Long B40-EV KLMH810ECT (T7-2026)"
+    ],
+    "page": 9,
+    "number": "172",
+    "archive": [
+      "Bến xe Vũng Tàu - Trung Tâm Hành Chính BRVT - Bến Thành"
+    ],
+    "name": "Bến xe Vũng Tàu – Trung Tâm Hành Chính BRVT – Bến Thành",
+    "voice": "Tuyến xe từ Bến xe Vũng Tàu, đi Trung Tâm Hành Chính BRVT, đi Bến Thành."
+  },
+  {
+    "cars": [
+      "Vinfast GB10 BNE1ELRVN"
+    ],
+    "page": 9,
+    "number": "179",
+    "archive": [
+      "Nội khu Vinhomes Grand Park"
+    ],
+    "name": "Nội khu Vinhomes Grand Park",
+    "voice": "Tuyến xe từ Nội khu Vinhomes Grand Park."
+  },
+  {
+    "cars": [
+      "Vinfast GB10 BNE1ELRVN"
+    ],
+    "page": 9,
+    "number": "180",
+    "archive": [
+      "Vinhomes Grand Park - Trung tâm Thành phố"
+    ],
+    "name": "Vinhomes Grand Park – Trung tâm Thành phố",
+    "voice": "Tuyến xe từ Vinhomes Grand Park, đi Trung tâm Thành phố."
+  },
+  {
+    "cars": [
+      "VNE.CAR 14AC i10"
+    ],
+    "page": 9,
+    "number": "D1",
+    "archive": [
+      "Thảo Cầm Viên - Công viên 23/9"
+    ],
+    "name": "Thảo Cầm Viên – Công viên 23/9",
+    "voice": "Tuyến xe từ Thảo Cầm Viên, đi Công viên 23/9."
+  },
+  {
+    "cars": [
+      "VNE.CAR 14AC i10"
+    ],
+    "page": 9,
+    "number": "D2",
+    "archive": [
+      "Sky Garden (Phạm Văn Nghị) - Cresent Mall (Hoàng Văn Thái)"
+    ],
+    "name": "Sky Garden (Phạm Văn Nghị) – Crescent Mall (Hoàng Văn Thái)",
+    "voice": "Tuyến xe từ Sky Garden (Phạm Văn Nghị), đi Crescent Mall (Hoàng Văn Thái)."
+  },
+  {
+    "cars": [
+      "VNE.CAR 14AC i10"
+    ],
+    "page": 9,
+    "number": "D3",
+    "archive": [
+      "Riverside Resident (Tân Phú) - Cresent Mall (Hoàng Văn Thái)"
+    ],
+    "name": "Riverside Resident (Tân Phú) – Crescent Mall (Hoàng Văn Thái)",
+    "voice": "Tuyến xe từ Riverside Resident (Tân Phú), đi Crescent Mall (Hoàng Văn Thái)."
+  },
+  {
+    "cars": [
+      "Vinfast GB10 BNE1ELRVN"
+    ],
+    "page": 9,
+    "number": "D4",
+    "archive": [
+      "Vinhomes Grand Park - Bến xe buýt Sài Gòn"
+    ],
+    "name": "Vinhomes Grand Park – Bến xe buýt Sài Gòn",
+    "voice": "Tuyến xe từ Vinhomes Grand Park, đi Bến xe buýt Sài Gòn."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B80 CityStar Euro 2 Connector"
+    ],
+    "page": 9,
+    "number": "S11",
+    "archive": [
+      "KTX Đaị học Sư Phạm - Bến Thành"
+    ],
+    "name": "KTX Đại học Sư Phạm – Bến Thành",
+    "voice": "Tuyến xe từ ký túc xá Đại học Sư Phạm, đi Bến Thành."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B80 CityStar Euro 2 Connector"
+    ],
+    "page": 9,
+    "number": "S13",
+    "archive": [
+      "Trường Đại học Hoa Sen - Cộng Hòa - CVPM Quang Trung"
+    ],
+    "name": "Trường Đại học Hoa Sen – Cộng Hòa – CVPM Quang Trung",
+    "voice": "Tuyến xe từ Trường Đại học Hoa Sen, đi Cộng Hòa, đi công viên phần mềm Quang Trung."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B80 CityStar Euro 2 Connector"
+    ],
+    "page": 9,
+    "number": "S14",
+    "archive": [
+      "Trường Đại học Hoa Sen - Âu Cơ - CVPM Quang Trung"
+    ],
+    "name": "Trường Đại học Hoa Sen – Âu Cơ – CVPM Quang Trung",
+    "voice": "Tuyến xe từ Trường Đại học Hoa Sen, đi Âu Cơ, đi công viên phần mềm Quang Trung."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B80 CityStar Euro 2 Connector"
+    ],
+    "page": 9,
+    "number": "S15",
+    "archive": [
+      "Trường Đại học Hoa Sen - CMT8 - CVPM Quang Trung"
+    ],
+    "name": "Trường Đại học Hoa Sen – CMT8 – CVPM Quang Trung",
+    "voice": "Tuyến xe từ Trường Đại học Hoa Sen, đi Cách mạng tháng tám, đi công viên phần mềm Quang Trung."
+  },
+  {
+    "cars": [
+      "Mercedes-Benz B80 CityStar Euro 2 Connector"
+    ],
+    "page": 9,
+    "number": "S16",
+    "archive": [
+      "Trường Đại học Hoa Sen - Quang Trung - CVPM Quang Trung"
+    ],
+    "name": "Trường Đại học Hoa Sen – Quang Trung – CVPM Quang Trung",
+    "voice": "Tuyến xe từ Trường Đại học Hoa Sen, đi Quang Trung, đi công viên phần mềm Quang Trung."
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "60-1",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "60-2",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "60-3",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "60-4",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "60-5",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "60-6",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "60-7",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-1",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-2",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-3",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-4",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-5",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-05",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-6",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-7",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-8",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-9",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [],
+    "page": 9,
+    "number": "61-16",
+    "archive": [],
+    "name": ""
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)"
+    ],
+    "page": 9,
+    "number": "0/0",
+    "archive": [
+      "Bến xe Chợ Lớn - Chợ đầu mối thủy hải sản khô Bình Hưng (6/2005 - 2006)",
+      "Bến xe Chợ Lớn - Lê Quang Sung - Phạm Đình Hổ - Tháp Mười - Chu Văn An - Phan Văn Khỏe",
+      "Trịnh Hoài Đức - Vạn Kiếp - Cầu Chà Và - Cao Xuân Dục - Tùng Thiện Vương - Cầu Nhị Thiên",
+      "Nguyễn Văn Linh - Chợ đầu mối thủy hải sản khô Bình Hưng"
+    ],
+    "name": "Bến xe Chợ Lớn – Chợ đầu mối thủy hải sản khô Bình Hưng",
+    "voice": "Tuyến xe từ Bến xe Chợ Lớn, đi Chợ đầu mối thủy hải sản khô Bình Hưng."
+  },
+  {
+    "cars": [
+      "Phuong Trinh 12A (Đa-su)"
+    ],
+    "page": 9,
+    "number": "0/1",
+    "archive": [
+      "Chợ Hiệp Bình Chánh - Trung tâm y tế quận Thủ Đức - Khu công nghiệp Bình Chiều (2005 - 2"
+    ],
+    "name": "Chợ Hiệp Bình Chánh – Trung tâm y tế quận Thủ Đức – Khu công nghiệp Bình Chiều",
+    "voice": "Tuyến xe từ Chợ Hiệp Bình Chánh, đi Trung tâm y tế quận Thủ Đức, đi Khu công nghiệp Bình Chiều."
+  },
+  {
+    "cars": [
+      "Phương Trinh 12A (Đa-su)"
+    ],
+    "page": 10,
+    "number": "0/2",
+    "archive": [
+      "UBND phường Long Phước – Suối Tiên – Sân Golf Quận 9",
+      "UBND phường Long Phước – Long Thuận - Nguyễn Xiên - Lò Lu - Lã Xuân Oai -",
+      "Làng Tăng Phú - Lê Văn Việt - Man Thiện - Lê Văn Việt – Xa lộ Hà Nội - Khu du lịch Suối Tiên",
+      "Đường 100 - Hoàng Hữu Nam - Đường vào sân Golf Quận 9"
+    ],
+    "name": "UBND phường Long Phước – Suối Tiên – Sân Golf Quận 9",
+    "voice": "Tuyến xe từ UBND phường Long Phước, đi Suối Tiên, đi Sân Golf Quận 9."
+  },
+  {
+    "cars": [],
+    "page": 10,
+    "number": "0/3",
+    "archive": [
+      "Cư xá Tân Sơn Nhì – Hòa Bình – Ngã tư Bốn Xã - Ba Vân"
+    ],
+    "name": "Cư xá Tân Sơn Nhì – Hòa Bình – Ngã tư Bốn Xã – Ba Vân",
+    "voice": "Tuyến xe từ Cư xá Tân Sơn Nhì, đi Hòa Bình, đi Ngã tư Bốn Xã, đi Ba Vân."
+  },
+  {
+    "cars": [],
+    "page": 10,
+    "number": "0/4",
+    "archive": [
+      "Đầm Sen – Hòa Bình – Lạc Long Quân - Lũy Bán Bích"
+    ],
+    "name": "Đầm Sen – Hòa Bình – Lạc Long Quân – Lũy Bán Bích",
+    "voice": "Tuyến xe từ Đầm Sen, đi Hòa Bình, đi Lạc Long Quân, đi Lũy Bán Bích."
+  }
+]
